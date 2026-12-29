@@ -140,7 +140,7 @@
     .app-header {
       background: var(--bg-surface);
       border-bottom: 1px solid var(--border);
-      padding: 10px 18px;
+      padding: 10px 16px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -157,20 +157,21 @@
       align-items: center;
       gap: 10px;
       font-weight: 800;
-      font-size: 1.08rem;
+      font-size: 1.05rem;
       letter-spacing: -0.02em;
       white-space: nowrap;
     }
 
     .brand-icon {
-      width: 36px;
-      height: 36px;
+      width: 34px;
+      height: 34px;
       border-radius: 10px;
       background: linear-gradient(135deg, #4f46e5, #ec4899);
       color: #ffffff;
       display: grid;
       place-items: center;
       box-shadow: 0 4px 12px rgba(79, 70, 229, 0.35);
+      font-size: 1rem;
     }
 
     .class-bar {
@@ -184,11 +185,11 @@
       background: var(--bg-surface-2);
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
-      padding: 8px 34px 8px 12px;
+      padding: 8px 32px 8px 12px;
       font-weight: 700;
-      font-size: 0.9rem;
-      min-width: 165px;
-      max-width: 240px;
+      font-size: 0.88rem;
+      min-width: 150px;
+      max-width: 220px;
       min-height: 38px;
       outline: none;
       cursor: pointer;
@@ -206,7 +207,7 @@
     .save-cluster {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       background: var(--bg-surface-2);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
@@ -215,11 +216,11 @@
     }
 
     .btn-save {
-      min-height: 34px;
-      padding: 6px 14px;
+      min-height: 32px;
+      padding: 5px 12px;
       border-radius: var(--radius-sm);
       font-weight: 700;
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       background: var(--accent);
       color: #ffffff;
       box-shadow: 0 3px 10px rgba(79, 70, 229, 0.3);
@@ -247,12 +248,6 @@
     @keyframes unsavedPulse {
       0%, 100% { box-shadow: 0 0 0 2px var(--warning-soft); }
       50% { box-shadow: 0 0 0 5px rgba(245, 158, 11, 0.28); }
-    }
-
-    .save-meta {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.15;
     }
 
     .last-saved-text {
@@ -318,7 +313,7 @@
       padding: 8px 13px;
       border-radius: var(--radius-sm);
       font-weight: 600;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
       min-height: 38px;
       white-space: nowrap;
     }
@@ -330,19 +325,20 @@
     }
 
     .btn-icon {
-      width: 38px;
-      height: 38px;
+      width: 36px;
+      height: 36px;
       padding: 0;
       border-radius: var(--radius-sm);
       background: var(--bg-surface-2);
       color: var(--text-primary);
       border: 1px solid var(--border);
+      font-size: 0.95rem;
     }
 
     .btn-icon:hover:not(:disabled) {
       background: var(--bg-hover);
       border-color: var(--accent);
-      color: var(--accent);
+      color: var(--accent-hover);
     }
 
     .btn-secondary {
@@ -410,6 +406,8 @@
       align-items: center;
       gap: 14px;
       position: relative;
+      width: 100%;
+      min-width: 0;
     }
 
     .stats-bar {
@@ -423,15 +421,15 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .stat-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .stat-pills { display: flex; flex-wrap: wrap; gap: 7px; }
 
     .stat-pill {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 5px 11px;
+      padding: 5px 10px;
       border-radius: var(--radius-full);
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       font-weight: 700;
       background: var(--bg-surface-2);
       color: var(--text-secondary);
@@ -445,8 +443,8 @@
     .toggle-wrap {
       display: inline-flex;
       align-items: center;
-      gap: 9px;
-      font-size: 0.85rem;
+      gap: 8px;
+      font-size: 0.84rem;
       font-weight: 600;
       color: var(--text-primary);
       cursor: pointer;
@@ -455,8 +453,8 @@
 
     .switch {
       position: relative;
-      width: 44px;
-      height: 24px;
+      width: 42px;
+      height: 23px;
       background: var(--border);
       border-radius: var(--radius-full);
       transition: background 0.2s ease;
@@ -465,8 +463,8 @@
     .switch::after {
       content: "";
       position: absolute;
-      top: 3px;
-      left: 3px;
+      top: 2.5px;
+      left: 2.5px;
       width: 18px;
       height: 18px;
       border-radius: 50%;
@@ -477,12 +475,12 @@
 
     .toggle-wrap input { display: none; }
     .toggle-wrap input:checked + .switch { background: var(--accent); }
-    .toggle-wrap input:checked + .switch::after { transform: translateX(20px); }
+    .toggle-wrap input:checked + .switch::after { transform: translateX(19px); }
 
     .wheel-container {
       position: relative;
       width: 100%;
-      max-width: 495px;
+      max-width: 480px;
       aspect-ratio: 1 / 1;
       display: grid;
       place-items: center;
@@ -501,20 +499,19 @@
       position: absolute;
       width: 21%;
       height: 21%;
-      min-width: 66px;
-      min-height: 66px;
-      max-width: 92px;
-      max-height: 92px;
+      min-width: 62px;
+      min-height: 62px;
+      max-width: 90px;
+      max-height: 90px;
       border-radius: 50%;
       background: var(--wheel-hub-bg);
       color: var(--wheel-hub-text);
       border: 5px solid var(--wheel-rim);
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
       font-weight: 900;
-      font-size: clamp(0.85rem, 2vw, 1.1rem);
+      font-size: clamp(0.82rem, 2vw, 1.05rem);
       letter-spacing: 0.05em;
       z-index: 5;
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
 
     .center-spin-btn:hover:not(:disabled) {
@@ -530,13 +527,13 @@
       flex-wrap: wrap;
       align-items: center;
       justify-content: center;
-      gap: 10px;
+      gap: 8px;
       width: 100%;
     }
 
     .btn-spin-main {
-      padding: 11px 26px;
-      font-size: 0.98rem;
+      padding: 10px 24px;
+      font-size: 0.96rem;
       font-weight: 800;
       border-radius: var(--radius-full);
       background: linear-gradient(135deg, #4f46e5, #ec4899);
@@ -550,451 +547,16 @@
       box-shadow: 0 12px 26px rgba(79, 70, 229, 0.45);
     }
 
+    /* Spin Speed Card */
     .speed-control-card {
       width: 100%;
       background: var(--bg-surface-2);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
-      padding: 11px 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-    }
-
-    .speed-header {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .speed-title {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-size: 0.84rem;
-      font-weight: 700;
-      color: var(--text-primary);
-    }
-
-    .speed-value-badge {
-      padding: 2px 9px;
-      border-radius: var(--radius-full);
-      background: var(--accent-soft);
-      color: var(--accent-hover);
-      font-size: 0.8rem;
-      font-weight: 800;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .speed-presets { display: flex; flex-wrap: wrap; gap: 6px; }
-
-    .preset-pill {
-      padding: 4px 10px;
-      border-radius: var(--radius-full);
-      font-size: 0.76rem;
-      font-weight: 700;
-      background: var(--bg-surface);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      min-height: 28px;
-    }
-
-    .preset-pill:hover { border-color: var(--accent); color: var(--accent-hover); }
-    .preset-pill.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
-
-    .speed-slider-row { display: flex; align-items: center; gap: 10px; }
-
-    .speed-bound {
-      font-size: 0.75rem;
-      font-weight: 700;
-      color: var(--text-muted);
-      min-width: 24px;
-      text-align: center;
-    }
-
-    .range-slider {
-      flex: 1;
-      height: 6px;
-      border-radius: var(--radius-full);
-      background: var(--border);
-      outline: none;
-      appearance: none;
-      cursor: pointer;
-    }
-
-    .range-slider::-webkit-slider-thumb {
-      appearance: none;
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      background: var(--accent);
-      border: 3px solid var(--bg-surface);
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
-      cursor: pointer;
-      transition: transform 0.15s ease;
-    }
-
-    .range-slider::-webkit-slider-thumb:hover { transform: scale(1.14); }
-
-    .range-slider::-moz-range-thumb {
-      width: 20px;
-      height: 20px;
-      border-radius: 50%;
-      background: var(--accent);
-      border: 3px solid var(--bg-surface);
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
-      cursor: pointer;
-    }
-
-    .shortcut-hint {
-      font-size: 0.77rem;
-      color: var(--text-muted);
-      text-align: center;
-    }
-
-    .kbd {
-      display: inline-block;
-      padding: 1px 6px;
-      border-radius: 5px;
-      border: 1px solid var(--border);
-      background: var(--bg-surface-2);
-      font-weight: 700;
-      font-size: 0.72rem;
-    }
-
-    /* =========================================================================
-       RIGHT PANEL: MANAGEMENT TABS (COMPLETED)
-       ========================================================================= */
-    .side-panel {
-      background: var(--bg-surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      box-shadow: var(--shadow-md);
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      max-height: calc(100vh - 102px);
-      min-height: 540px;
-    }
-
-    .tabs-nav {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      background: var(--bg-surface-2);
-      padding: 6px;
-      gap: 6px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .tab-btn {
-      padding: 9px 6px;
-      border-radius: var(--radius-sm);
-      font-weight: 700;
-      font-size: 0.83rem;
-      color: var(--text-secondary);
-      gap: 5px;
-    }
-
-    .tab-btn.active {
-      background: var(--bg-surface);
-      color: var(--accent-hover);
-      box-shadow: var(--shadow-sm);
-    }
-
-    .tab-badge {
-      padding: 1px 7px;
-      border-radius: var(--radius-full);
-      font-size: 0.73rem;
-      background: var(--bg-surface-2);
-      color: var(--text-secondary);
-    }
-
-    .tab-btn.active .tab-badge {
-      background: var(--accent-soft);
-      color: var(--accent-hover);
-    }
-
-    .tab-content {
-      display: none;
-      flex-direction: column;
-      flex: 1;
-      overflow: hidden;
-    }
-
-    .tab-content.active { display: flex; }
-
-    .panel-toolbar {
       padding: 12px 14px;
-      border-bottom: 1px solid var(--border);
       display: flex;
       flex-direction: column;
-      gap: 8px;
-    }
-
-    .input-row {
-      display: flex;
-      gap: 8px;
-    }
-
-    .text-input, .bulk-textarea {
-      width: 100%;
-      background: var(--bg-surface-2);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 8px 12px;
-      font-size: 0.88rem;
-      outline: none;
-      transition: border-color 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .text-input:focus, .bulk-textarea:focus {
-      border-color: var(--accent);
-      box-shadow: 0 0t(:disabled) {
-      background: var(--bg-hover);
-      border-color: var(--accent);
-    }
-
-    .btn-primary {
-      background: linear-gradient(135deg, var(--accent), #7c3aed);
-      color: #ffffff;
-      box-shadow: 0 4px 12px rgba(79, 70, 229, 0.3);
-    }
-
-    .btn-primary:hover:not(:disabled) {
-      filter: brightness(1.08);
-      transform: translateY(-1px);
-    }
-
-    .btn-success {
-      background: var(--success);
-      color: #ffffff;
-    }
-
-    .btn-success:hover:not(:disabled) {
-      filter: brightness(1.07);
-    }
-
-    .btn-danger-soft {
-      background: var(--danger-soft);
-      color: var(--danger);
-      border: 1px solid transparent;
-    }
-
-    .btn-danger-soft:hover:not(:disabled) {
-      background: var(--danger);
-      color: #ffffff;
-    }
-
-    .btn-danger {
-      background: var(--danger);
-      color: #ffffff;
-    }
-
-    .btn-danger:hover:not(:disabled) {
-      filter: brightness(1.08);
-    }
-
-    /* =========================================================================
-       MAIN 2-COLUMN WORKSPACE
-       ========================================================================= */
-    .main-grid {
-      flex: 1;
-      display: grid;
-      grid-template-columns: minmax(0, 1.2fr) minmax(340px, 440px);
-      gap: 20px;
-      padding: 18px 20px;
-      max-width: 1460px;
-      width: 100%;
-      margin: 0 auto;
-      align-items: start;
-    }
-
-    /* LEFT PANEL: WHEEL STAGE */
-    .wheel-stage {
-      background: var(--bg-surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 18px 20px;
-      box-shadow: var(--shadow-md);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 14px;
-      position: relative;
-    }
-
-    .stats-bar {
-      width: 100%;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
       gap: 10px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .stat-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .stat-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 5px 11px;
-      border-radius: var(--radius-full);
-      font-size: 0.82rem;
-      font-weight: 700;
-      background: var(--bg-surface-2);
-      color: var(--text-secondary);
-    }
-
-    .stat-pill .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-    }
-
-    .stat-pill.active .dot { background: var(--success); }
-    .stat-pill.absent .dot { background: var(--warning); }
-    .stat-pill.eliminated .dot { background: var(--danger); }
-
-    /* Standard Toggle Switch */
-    .toggle-wrap {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--text-primary);
-      cursor: pointer;
-      user-select: none;
-    }
-
-    .switch {
-      position: relative;
-      width: 44px;
-      height: 24px;
-      background: var(--border);
-      border-radius: var(--radius-full);
-      transition: background 0.2s ease;
-    }
-
-    .switch::after {
-      content: "";
-      position: absolute;
-      top: 3px;
-      left: 3px;
-      width: 18px;
-      height: 18px;
-      border-radius: 50%;
-      background: #ffffff;
-      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
-      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .toggle-wrap input {
-      display: none;
-    }
-
-    .toggle-wrap input:checked + .switch {
-      background: var(--accent);
-    }
-
-    .toggle-wrap input:checked + .switch::after {
-      transform: translateX(20px);
-    }
-
-    /* Wheel Canvas Wrapper */
-    .wheel-container {
-      position: relative;
-      width: 100%;
-      max-width: 495px;
-      aspect-ratio: 1 / 1;
-      display: grid;
-      place-items: center;
-      margin: 2px auto;
-    }
-
-    #wheelCanvas {
-      width: 100%;
-      height: 100%;
-      display: block;
-      cursor: pointer;
-      touch-action: manipulation;
-    }
-
-    .center-spin-btn {
-      position: absolute;
-      width: 21%;
-      height: 21%;
-      min-width: 66px;
-      min-height: 66px;
-      max-width: 92px;
-      max-height: 92px;
-      border-radius: 50%;
-      background: var(--wheel-hub-bg);
-      color: var(--wheel-hub-text);
-      border: 5px solid var(--wheel-rim);
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
-      font-weight: 900;
-      font-size: clamp(0.85rem, 2vw, 1.1rem);
-      letter-spacing: 0.05em;
-      z-index: 5;
-      transition: transform 0.15s ease, box-shadow 0.15s ease;
-    }
-
-    .center-spin-btn:hover:not(:disabled) {
-      transform: scale(1.07);
-      box-shadow: 0 10px 28px rgba(99, 102, 241, 0.5);
-      color: var(--accent-hover);
-    }
-
-    .center-spin-btn:active:not(:disabled) {
-      transform: scale(0.95);
-    }
-
-    /* Spin Controls */
-    .wheel-controls {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      width: 100%;
-    }
-
-    .btn-spin-main {
-      padding: 11px 26px;
-      font-size: 0.98rem;
-      font-weight: 800;
-      border-radius: var(--radius-full);
-      background: linear-gradient(135deg, #4f46e5, #ec4899);
-      color: #ffffff;
-      box-shadow: 0 8px 20px rgba(79, 70, 229, 0.35);
-      letter-spacing: 0.02em;
-    }
-
-    .btn-spin-main:hover:not(:disabled) {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 26px rgba(79, 70, 229, 0.45);
-    }
-
-    /* Controllable Spin Speed Card */
-    .speed-control-card {
-      width: 100%;
-      background: var(--bg-surface-2);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 11px 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
     }
 
     .speed-header {
@@ -1009,7 +571,7 @@
       display: inline-flex;
       align-items: center;
       gap: 7px;
-      font-size: 0.84rem;
+      font-size: 0.85rem;
       font-weight: 700;
       color: var(--text-primary);
     }
@@ -1041,25 +603,31 @@
       min-height: 28px;
     }
 
-    .preset-pill:hover {
-      border-color: var(--accent);
-      color: var(--accent-hover);
-    }
-
-    .preset-pill.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-    }
+    .preset-pill:hover { border-color: var(--accent); color: var(--accent-hover); }
+    .preset-pill.active { background: var(--accent); border-color: var(--accent); color: #ffffff; }
 
     .speed-slider-row {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
     }
 
+    .step-btn {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+      font-weight: 800;
+      font-size: 0.95rem;
+      flex-shrink: 0;
+    }
+
+    .step-btn:hover { border-color: var(--accent); color: var(--accent-hover); }
+
     .speed-bound {
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-weight: 700;
       color: var(--text-muted);
       min-width: 24px;
@@ -1085,11 +653,6 @@
       border: 3px solid var(--bg-surface);
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
       cursor: pointer;
-      transition: transform 0.15s ease;
-    }
-
-    .range-slider::-webkit-slider-thumb:hover {
-      transform: scale(1.14);
     }
 
     .range-slider::-moz-range-thumb {
@@ -1103,9 +666,10 @@
     }
 
     .shortcut-hint {
-      font-size: 0.77rem;
+      font-size: 0.76rem;
       color: var(--text-muted);
       text-align: center;
+      line-height: 1.7;
     }
 
     .kbd {
@@ -1116,6 +680,7 @@
       background: var(--bg-surface-2);
       font-weight: 700;
       font-size: 0.72rem;
+      color: var(--text-secondary);
     }
 
     /* =========================================================================
@@ -1130,7 +695,8 @@
       flex-direction: column;
       overflow: hidden;
       max-height: calc(100vh - 102px);
-      min-height: 540px;
+      min-height: 520px;
+      width: 100%;
     }
 
     .tabs-nav {
@@ -1146,7 +712,7 @@
       padding: 9px 6px;
       border-radius: var(--radius-sm);
       font-weight: 700;
-      font-size: 0.83rem;
+      font-size: 0.82rem;
       color: var(--text-secondary);
       gap: 5px;
     }
@@ -1160,7 +726,7 @@
     .tab-badge {
       padding: 1px 7px;
       border-radius: var(--radius-full);
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       background: var(--bg-surface-2);
       color: var(--text-secondary);
     }
@@ -1177,9 +743,7 @@
       overflow: hidden;
     }
 
-    .tab-content.active {
-      display: flex;
-    }
+    .tab-content.active { display: flex; }
 
     .panel-toolbar {
       padding: 12px 14px;
@@ -1189,271 +753,245 @@
       gap: 8px;
     }
 
-    .quick-add-row {
+    .input-row {
       display: flex;
       gap: 8px;
+      align-items: center;
     }
 
-    .text-input {
-      flex: 1;
+    .text-input, .bulk-textarea {
+      width: 100%;
       background: var(--bg-surface-2);
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
-      padding: 9px 12px;
-      font-size: 0.9rem;
+      padding: 8px 12px;
+      font-size: 0.88rem;
+      color: var(--text-primary);
       outline: none;
-      min-width: 0;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .text-input:focus {
+    .text-input:focus, .bulk-textarea:focus {
       border-color: var(--accent);
       box-shadow: 0 0 0 3px var(--accent-soft);
-      background: var(--bg-surface);
     }
 
-    .toolbar-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
+    .bulk-textarea {
+      min-height: 150px;
+      resize: vertical;
+      line-height: 1.5;
     }
 
-    .list-scroll {
+    .scroll-list {
       flex: 1;
       overflow-y: auto;
-      padding: 10px 14px 16px;
+      padding: 10px 14px;
       display: flex;
       flex-direction: column;
       gap: 7px;
     }
 
-    .list-item {
+    .student-row {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
-      padding: 9px 11px;
+      gap: 8px;
+      padding: 8px 10px;
       border-radius: var(--radius-sm);
       background: var(--bg-surface-2);
-      border: 1px solid transparent;
-      transition: background 0.15s ease, opacity 0.15s ease;
+      border: 1px solid var(--border);
     }
 
-    .list-item:hover {
-      border-color: var(--border);
-      background: var(--bg-hover);
-    }
+    .student-row.is-absent { opacity: 0.65; border-style: dashed; }
+    .student-row.is-eliminated { opacity: 0.55; }
+    .student-row.is-eliminated .student-name { text-decoration: line-through; }
 
-    .list-item.is-absent {
-      opacity: 0.6;
-      background: var(--bg-surface);
-      border: 1px dashed var(--border);
-    }
-
-    .item-left {
+    .student-info {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       min-width: 0;
       flex: 1;
     }
 
     .color-dot {
-      width: 11px;
-      height: 11px;
+      width: 10px;
+      height: 10px;
       border-radius: 50%;
       flex-shrink: 0;
     }
 
-    .item-name {
+    .student-name {
+      font-size: 0.88rem;
       font-weight: 600;
-      font-size: 0.92rem;
+      white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
-      white-space: nowrap;
-    }
-
-    .list-item.is-absent .item-name {
-      text-decoration: line-through;
-      color: var(--text-muted);
-    }
-
-    .item-actions {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-shrink: 0;
     }
 
     .status-chip {
-      padding: 4px 10px;
-      border-radius: var(--radius-full);
-      font-size: 0.74rem;
+      font-size: 0.68rem;
       font-weight: 700;
-      min-height: 28px;
-    }
-
-    .status-chip.present {
-      background: var(--success-soft);
-      color: var(--success);
-    }
-
-    .status-chip.absent {
-      background: var(--warning-soft);
-      color: var(--warning);
-    }
-
-    .status-chip.restore {
-      background: var(--accent-soft);
-      color: var(--accent-hover);
-    }
-
-    .status-chip.restore:hover {
-      background: var(--accent);
-      color: #ffffff;
-    }
-
-    .mini-del-btn {
-      width: 28px;
-      height: 28px;
-      border-radius: 6px;
-      color: var(--text-muted);
-    }
-
-    .mini-del-btn:hover {
-      background: var(--danger-soft);
-      color: var(--danger);
-    }
-
-    .history-num {
-      min-width: 28px;
-      height: 28px;
-      border-radius: 8px;
-      background: var(--accent-soft);
-      color: var(--accent-hover);
-      font-weight: 800;
-      font-size: 0.78rem;
-      display: grid;
-      place-items: center;
+      padding: 2px 7px;
+      border-radius: var(--radius-full);
+      text-transform: uppercase;
       flex-shrink: 0;
     }
 
-    .history-meta {
+    .status-chip.active { background: var(--success-soft); color: var(--success); }
+    .status-chip.absent { background: var(--warning-soft); color: var(--warning); }
+    .status-chip.eliminated { background: var(--danger-soft); color: var(--danger); }
+
+    .row-actions { display: flex; gap: 4px; flex-shrink: 0; }
+
+    .mini-btn {
+      padding: 4px 8px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      border-radius: 7px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+    }
+
+    .mini-btn:hover { border-color: var(--accent); color: var(--accent-hover); }
+    .mini-btn.del:hover { border-color: var(--danger); color: var(--danger); }
+
+    .history-item {
       display: flex;
-      flex-direction: column;
-      min-width: 0;
+      align-items: center;
+      justify-content: space-between;
+      padding: 9px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface-2);
+      border: 1px solid var(--border);
+      font-size: 0.86rem;
     }
 
     .history-time {
       font-size: 0.74rem;
       color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
     }
-
-    .history-tag {
-      font-size: 0.7rem;
-      font-weight: 700;
-      padding: 3px 8px;
-      border-radius: var(--radius-full);
-    }
-
-    .history-tag.elim { background: var(--danger-soft); color: var(--danger); }
-    .history-tag.kept { background: var(--success-soft); color: var(--success); }
-    .history-tag.undone { background: var(--warning-soft); color: var(--warning); }
 
     .empty-state {
       text-align: center;
-      padding: 36px 20px;
       color: var(--text-muted);
-      font-size: 0.9rem;
+      font-size: 0.85rem;
+      padding: 36px 16px;
+    }
+
+    .manage-section {
+      padding: 14px;
       display: flex;
       flex-direction: column;
-      align-items: center;
+      gap: 12px;
+      overflow-y: auto;
+      flex: 1;
+    }
+
+    .manage-card {
+      background: var(--bg-surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
       gap: 10px;
     }
 
-    /* =========================================================================
-       PRESENTATION / FULLSCREEN MODE
-       ========================================================================= */
-    body.presentation-mode .app-header,
-    body.presentation-mode .side-panel,
-    body.presentation-mode .stats-bar,
-    body.presentation-mode .wheel-controls,
-    body.presentation-mode .speed-control-card,
-    body.presentation-mode .shortcut-hint {
-      display: none !important;
+    .manage-label {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-primary);
     }
 
-    body.presentation-mode .main-grid {
+    .manage-hint {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .btn-group-wrap {
       display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 100vh;
-      max-width: none;
-      padding: 16px;
+      flex-wrap: wrap;
+      gap: 8px;
     }
 
-    body.presentation-mode .wheel-stage {
-      width: 100%;
-      height: calc(100vh - 32px);
-      background: transparent;
-      border: none;
-      box-shadow: none;
-      justify-content: center;
-      padding: 0;
-    }
-
-    body.presentation-mode .wheel-container {
-      max-width: min(82vh, 88vw);
-    }
-
-    .pres-floating-bar {
+    /* =========================================================================
+       PRESENTATION MODE BAR (Hidden by default!)
+       ========================================================================= */
+    .presentation-bar {
       display: none;
       position: fixed;
       bottom: 18px;
       left: 50%;
       transform: translateX(-50%);
+      z-index: 60;
       background: var(--bg-surface);
       border: 1px solid var(--border);
-      box-shadow: var(--shadow-lg);
       border-radius: var(--radius-full);
       padding: 8px 14px;
+      box-shadow: var(--shadow-lg);
       align-items: center;
-      gap: 8px;
-      z-index: 60;
-      max-width: 95vw;
+      gap: 10px;
       flex-wrap: wrap;
       justify-content: center;
+      max-width: calc(100vw - 24px);
     }
 
-    body.presentation-mode .pres-floating-bar {
+    .pres-class-info {
+      font-weight: 800;
+      font-size: 0.9rem;
+      padding: 0 6px;
+      white-space: nowrap;
+    }
+
+    body.presentation-mode .app-header,
+    body.presentation-mode .side-panel,
+    body.presentation-mode .speed-control-card,
+    body.presentation-mode .shortcut-hint,
+    body.presentation-mode .wheel-controls {
+      display: none !important;
+    }
+
+    body.presentation-mode .main-grid {
+      grid-template-columns: 1fr;
+      padding: 14px;
+      min-height: 100vh;
+      align-items: center;
+    }
+
+    body.presentation-mode .wheel-stage {
+      border: none;
+      background: transparent;
+      box-shadow: none;
+      padding-bottom: 80px;
+    }
+
+    body.presentation-mode .wheel-container {
+      max-width: min(82vh, 620px);
+    }
+
+    body.presentation-mode .presentation-bar {
       display: flex;
     }
 
-    .pres-class-badge {
-      font-weight: 800;
-      font-size: 0.9rem;
-      padding: 0 10px;
-      border-right: 1px solid var(--border);
-    }
-
     /* =========================================================================
-       MODALS, WINNER POP-UP & COUNTDOWN TIMER
+       MODALS (Hidden by default!)
        ========================================================================= */
-    .modal-backdrop {
+    .modal-overlay {
       position: fixed;
       inset: 0;
       background: var(--modal-backdrop);
       backdrop-filter: blur(5px);
       display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
+      place-items: center;
       z-index: 100;
-      animation: fadeIn 0.18s ease;
+      padding: 16px;
     }
 
-    .modal-backdrop.open {
-      display: flex;
-    }
+    .modal-overlay.open { display: grid; }
 
     .modal-card {
       background: var(--bg-surface);
@@ -1461,17 +999,24 @@
       border-radius: var(--radius-lg);
       box-shadow: var(--shadow-lg);
       width: 100%;
-      max-width: 520px;
-      max-height: 92vh;
+      max-width: 480px;
+      padding: 22px;
       display: flex;
       flex-direction: column;
-      overflow: hidden;
-      animation: popUp 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+      gap: 14px;
+      max-height: 90vh;
+      overflow-y: auto;
+      animation: popIn 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .modal-card.centered { text-align: center; }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: scale(0.92) translateY(10px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
     }
 
     .modal-header {
-      padding: 16px 20px;
-      border-bottom: 1px solid var(--border);
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -1479,980 +1024,526 @@
     }
 
     .modal-title {
-      font-size: 1.08rem;
+      font-size: 1.12rem;
       font-weight: 800;
     }
 
-    .modal-body {
-      padding: 18px 20px;
-      overflow-y: auto;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .modal-footer {
-      padding: 14px 20px;
-      border-top: 1px solid var(--border);
-      display: flex;
-      justify-content: flex-end;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .paste-area {
-      width: 100%;
-      min-height: 185px;
-      background: var(--bg-surface-2);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 12px;
-      font-size: 0.92rem;
-      resize: vertical;
-      outline: none;
-      line-height: 1.5;
-    }
-
-    .paste-area:focus {
-      border-color: var(--accent);
-      box-shadow: 0 0 0 3px var(--accent-soft);
-      background: var(--bg-surface);
-    }
-
-    .checkbox-row {
+    .checkbox-card {
       display: flex;
       align-items: flex-start;
       gap: 10px;
-      font-size: 0.88rem;
+      padding: 11px 12px;
+      background: var(--bg-surface-2);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
       cursor: pointer;
     }
 
-    .checkbox-row input {
-      margin-top: 3px;
-      width: 17px;
-      height: 17px;
+    .checkbox-card input[type="checkbox"] {
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      accent-color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .radio-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding: 4px 2px;
+    }
+
+    .radio-option {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .radio-option input[type="radio"] {
+      width: 16px;
+      height: 16px;
       accent-color: var(--accent);
     }
 
-    .radio-group {
-      display: flex;
-      gap: 16px;
-      flex-wrap: wrap;
-      font-size: 0.88rem;
-    }
-
-    .radio-group label {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      cursor: pointer;
-      font-weight: 600;
-    }
-
-    /* Big Winner Modal */
-    .winner-card {
-      max-width: 660px;
-      text-align: center;
-      border: 2px solid var(--accent);
-    }
-
-    .winner-scroll {
-      overflow-y: auto;
-      padding: 26px 22px 22px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 14px;
-    }
-
     .winner-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 5px 15px;
-      border-radius: var(--radius-full);
-      background: var(--accent-soft);
-      color: var(--accent-hover);
+      font-size: 0.8rem;
       font-weight: 800;
-      font-size: 0.84rem;
-      letter-spacing: 0.08em;
       text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent-hover);
     }
 
     .winner-name {
-      font-size: clamp(2.1rem, 7vw, 4.1rem);
+      font-size: clamp(1.7rem, 5vw, 2.4rem);
       font-weight: 900;
-      line-height: 1.1;
-      letter-spacing: -0.02em;
-      color: var(--text-primary);
+      line-height: 1.15;
+      background: linear-gradient(135deg, #818cf8, #ec4899);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
       word-break: break-word;
-      padding: 4px 0;
     }
 
-    .winner-status-pill {
-      font-size: 0.86rem;
-      font-weight: 700;
-      padding: 4px 14px;
-      border-radius: var(--radius-full);
-    }
-
-    .winner-status-pill.eliminated {
-      background: var(--danger-soft);
-      color: var(--danger);
-    }
-
-    .winner-status-pill.kept {
-      background: var(--success-soft);
-      color: var(--success);
-    }
-
-    /* Built-in Winner Countdown Timer */
+    /* Winner Countdown Timer */
     .timer-box {
-      width: 100%;
-      max-width: 480px;
       background: var(--bg-surface-2);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
-      padding: 14px 16px;
+      padding: 12px;
       display: flex;
       flex-direction: column;
-      gap: 11px;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .timer-display {
+      font-size: 1.8rem;
+      font-weight: 900;
+      font-variant-numeric: tabular-nums;
+      color: var(--text-primary);
+    }
+
+    .timer-display.urgent { color: var(--danger); }
+
+    .modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
       margin-top: 4px;
     }
 
-    .timer-top {
+    .modal-footer-end {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .timer-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 0.82rem;
-      font-weight: 800;
-      color: var(--text-secondary);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-
-    .timer-readout {
-      font-size: 2.3rem;
-      font-weight: 900;
-      font-variant-numeric: tabular-nums;
-      letter-spacing: -0.02em;
-      line-height: 1;
-      color: var(--text-primary);
-      transition: color 0.2s ease;
-    }
-
-    .timer-readout.warn { color: var(--warning); }
-    .timer-readout.danger {
-      color: var(--danger);
-      animation: timerPulse 0.9s infinite;
-    }
-
-    @keyframes timerPulse {
-      0%, 100% { transform: scale(1); }
-      50% { transform: scale(1.06); }
-    }
-
-    .timer-progress-track {
-      width: 100%;
-      height: 10px;
-      border-radius: var(--radius-full);
-      background: var(--border);
-      overflow: hidden;
-    }
-
-    .timer-progress-fill {
-      height: 100%;
-      width: 100%;
-      border-radius: var(--radius-full);
-      background: var(--success);
-      transition: width 0.22s linear, background-color 0.3s ease;
-    }
-
-    .timer-progress-fill.warn { background: var(--warning-bg); }
-    .timer-progress-fill.danger { background: var(--danger); }
-
-    .timer-presets-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-    }
-
-    .timer-custom-group {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      background: var(--bg-surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-full);
-      padding: 2px 4px 2px 10px;
-    }
-
-    .timer-custom-input {
-      width: 52px;
-      border: none;
-      background: transparent;
-      font-size: 0.8rem;
-      font-weight: 700;
-      text-align: center;
-      outline: none;
-    }
-
-    .timer-controls-row {
-      display: flex;
-      justify-content: center;
+      justify-content: flex-end;
       gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .winner-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-      width: 100%;
-      padding-top: 6px;
-    }
-
-    .winner-actions .btn {
-      padding: 11px 18px;
-      font-size: 0.94rem;
-      border-radius: var(--radius-md);
-    }
-
-    /* Confetti Canvas */
-    #confettiCanvas {
-      position: fixed;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-      z-index: 120;
-    }
-
-    /* Toast Notifications */
-    .toast-container {
-      position: fixed;
-      bottom: 20px;
-      right: 20px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      z-index: 150;
-      max-width: calc(100vw - 40px);
-    }
-
-    .toast {
-      background: var(--bg-surface-2);
-      color: var(--text-primary);
-      border: 1px solid var(--border);
-      padding: 11px 16px;
-      border-radius: var(--radius-sm);
-      font-size: 0.88rem;
-      font-weight: 700;
-      box-shadow: var(--shadow-lg);
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      animation: slideInRight 0.22s ease;
-    }
-
-    .toast.toast-success {
-      background: #059669;
-      color: #ffffff;
-      border-color: #10b981;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-
-    @keyframes popUp {
-      from { opacity: 0; transform: scale(0.92) translateY(14px); }
-      to { opacity: 1; transform: scale(1) translateY(0); }
-    }
-
-    @keyframes slideInRight {
-      from { opacity: 0; transform: translateX(24px); }
-      to { opacity: 1; transform: translateX(0); }
+      margin-top: 4px;
     }
 
     /* =========================================================================
-       RESPONSIVE BREAKPOINTS
+       MOBILE RESPONSIVE
        ========================================================================= */
-    @media (max-width: 1080px) {
-      .save-cluster {
-        order: 3;
-      }
-    }
-
     @media (max-width: 960px) {
       .main-grid {
         grid-template-columns: 1fr;
-        padding: 14px;
-        gap: 16px;
+        padding: 12px;
+        gap: 14px;
       }
-
       .side-panel {
         max-height: none;
-        min-height: 440px;
-      }
-
-      .list-scroll {
-        max-height: 360px;
+        min-height: 420px;
       }
     }
 
-    @media (max-width: 640px) {
+    @media (max-width: 600px) {
       .app-header {
         padding: 10px 12px;
+        gap: 8px;
       }
-
-      .class-bar {
-        width: 100%;
-      }
-
-      .class-select {
-        flex: 1;
-        max-width: none;
-      }
-
-      .save-cluster {
-        width: 100%;
-        justify-content: space-between;
-      }
-
-      .wheel-stage {
-        padding: 14px;
-      }
-
-      .btn-spin-main {
-        width: 100%;
-      }
+      .brand span { font-size: 0.96rem; }
+      .class-bar { width: 100%; }
+      .class-select { flex: 1; max-width: none; }
+      .save-cluster { width: 100%; justify-content: space-between; }
+      .wheel-stage { padding: 14px 12px; }
+      .stats-bar { flex-direction: column; align-items: flex-start; }
+      .speed-header { flex-direction: column; align-items: flex-start; }
     }
   </style>
 </head>
 <body>
-  <!-- Celebratory Confetti Overlay -->
-  <canvas id="confettiCanvas"></canvas>
-
   <div class="app-shell">
-    <!-- =======================================================================
-         TOP HEADER BAR
-         ======================================================================= -->
+    <!-- HEADER -->
     <header class="app-header">
       <div class="brand">
-        <div class="brand-icon" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="10"/>
-            <path d="M12 2v10l7 4"/>
-            <path d="M12 12 5 16"/>
-          </svg>
-        </div>
+        <div class="brand-icon" aria-hidden="true">🎯</div>
         <span>Classroom Spin Wheel</span>
       </div>
 
-      <!-- Multi-Class Selector & CRUD -->
+      <!-- Multi-Class Bar -->
       <div class="class-bar">
-        <select id="classSelect" class="class-select" aria-label="Select Class Wheel"></select>
-        <button id="btnNewClass" class="btn btn-secondary" title="Create New Class Wheel">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
-          <span>New</span>
-        </button>
-        <button id="btnRenameClass" class="btn-icon" title="Rename Current Class" aria-label="Rename Current Class">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
-        </button>
-        <button id="btnDeleteClass" class="btn-icon" title="Delete Current Class" aria-label="Delete Current Class">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"/><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
-        </button>
+        <select id="classSelect" class="class-select" aria-label="Select class"></select>
+        <button id="addClassBtn" class="btn-icon" title="New Class">＋</button>
+        <button id="renameClassBtn" class="btn-icon" title="Rename Class">✎</button>
+        <button id="deleteClassBtn" class="btn-icon" title="Delete Class">🗑</button>
       </div>
 
-      <!-- PROMINENT MANUAL SAVE BUTTON + AUTO-SAVE TOGGLE + LAST SAVED -->
-      <div class="save-cluster" aria-label="Save Controls">
-        <button id="btnManualSave" class="btn-save" title="Save all changes now (Ctrl+S)">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/>
-            <polyline points="17 21 17 13 7 13 7 21"/>
-            <polyline points="7 3 7 8 15 8"/>
-          </svg>
-          <span id="btnManualSaveLabel">Save</span>
-        </button>
-        <div class="save-meta">
-          <span id="lastSavedLabel" class="last-saved-text">Last saved: --:--:--</span>
-        </div>
-        <label class="autosave-toggle" title="Toggle Automatic Saving on every change">
-          <input type="checkbox" id="toggleAutoSave" checked />
+      <!-- Save Cluster -->
+      <div class="save-cluster">
+        <button id="saveBtn" class="btn-save">Save</button>
+        <span id="lastSavedText" class="last-saved-text">Saved</span>
+        <label class="autosave-toggle" title="Auto-save changes">
+          <input type="checkbox" id="autosaveCheck" checked />
           <span class="mini-switch"></span>
-          <span>Auto-Save</span>
+          <span>Auto</span>
         </label>
       </div>
 
-      <!-- Utility Actions -->
+      <!-- Header Actions -->
       <div class="header-actions">
-        <button id="btnMute" class="btn-icon" title="Toggle Sound" aria-label="Toggle Sound"></button>
-        <button id="btnTheme" class="btn-icon" title="Switch Theme" aria-label="Switch Theme"></button>
-        <button id="btnPresent" class="btn btn-secondary" title="Presentation / Fullscreen Mode (Shortcut: F)">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
-          <span>Present</span>
-        </button>
-        <button id="btnExport" class="btn-icon" title="Export Backup (.json)" aria-label="Export Backup">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        </button>
-        <button id="btnImport" class="btn-icon" title="Import Backup (.json)" aria-label="Import Backup">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-        </button>
-        <input type="file" id="importFileInput" accept=".json,application/json" style="display:none" />
+        <button id="openBulkModalBtn" class="btn btn-secondary btn-sm" title="Paste from Excel / Bulk Add">📋 Excel Paste</button>
+        <button id="presModeBtn" class="btn-icon" title="Presentation Mode (F)">⛶</button>
+        <button id="soundToggleBtn" class="btn-icon" title="Toggle Sound">🔊</button>
+        <button id="themeToggleBtn" class="btn-icon" title="Toggle Light/Dark Theme">☀️</button>
       </div>
     </header>
 
-    <!-- =======================================================================
-         MAIN WORKSPACE
-         ======================================================================= -->
+    <!-- MAIN 2-COLUMN WORKSPACE -->
     <main class="main-grid">
-      <!-- LEFT PANEL: SPIN WHEEL STAGE -->
-      <section class="wheel-stage" aria-label="Spin Wheel">
+      <!-- LEFT PANEL: WHEEL STAGE -->
+      <section class="wheel-stage">
         <div class="stats-bar">
           <div class="stat-pills">
-            <span class="stat-pill active"><span class="dot"></span>On Wheel: <strong id="countActive">0</strong></span>
+            <span class="stat-pill active"><span class="dot"></span>Active: <strong id="countActive">0</strong></span>
             <span class="stat-pill absent"><span class="dot"></span>Absent: <strong id="countAbsent">0</strong></span>
             <span class="stat-pill eliminated"><span class="dot"></span>Eliminated: <strong id="countEliminated">0</strong></span>
           </div>
 
-          <label class="toggle-wrap" title="Choose whether picked students are automatically eliminated or kept on the wheel">
-            <input type="checkbox" id="toggleAutoEliminate" checked />
+          <label class="toggle-wrap">
+            <input type="checkbox" id="autoEliminateCheck" />
             <span class="switch"></span>
-            <span id="autoEliminateLabel">Auto-Eliminate</span>
+            <span>Auto-Eliminate Winner</span>
           </label>
         </div>
 
-        <div class="wheel-container" id="wheelContainer">
+        <div class="wheel-container">
           <canvas id="wheelCanvas"></canvas>
-          <button id="centerSpinBtn" class="center-spin-btn" aria-label="Spin Wheel">SPIN</button>
+          <button id="centerSpinBtn" class="center-spin-btn">SPIN</button>
         </div>
 
         <div class="wheel-controls">
-          <button id="btnSpinMain" class="btn btn-spin-main">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-            <span>Spin the Wheel</span>
-          </button>
-          <button id="btnUndo" class="btn btn-secondary" disabled title="Restore most recently eliminated student">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-9-9 9 9 0 0 0-6 2.3L3 13"/></svg>
-            <span>Undo</span>
-          </button>
-          <button id="btnResetRound" class="btn btn-secondary" title="Bring all eliminated students back onto the wheel">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
-            <span>Reset Round</span>
-          </button>
+          <button id="spinBtn" class="btn-spin-main">🎡 Spin</button>
+          <button id="undoBtn" class="btn btn-secondary" disabled>↩ Undo</button>
+          <button id="shuffleBtn" class="btn btn-secondary">🔀 Shuffle</button>
+          <button id="resetRoundBtn" class="btn btn-secondary">↺ Reset Round</button>
         </div>
 
-        <!-- CONTROLLABLE SPIN SPEED -->
-        <div class="speed-control-card" aria-label="Spin Speed Control">
+        <!-- Controllable Spin Speed Card -->
+        <div class="speed-control-card">
           <div class="speed-header">
-            <div class="speed-title">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/><path d="M13.4 10.6 17 7"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/></svg>
-              <span>Spin Speed</span>
-              <span class="speed-value-badge" id="speedValueLabel">5.0s</span>
-            </div>
-            <div class="speed-presets" role="group" aria-label="Spin Speed Presets">
-              <button type="button" class="preset-pill" data-speed="2">Fast 2s</button>
-              <button type="button" class="preset-pill active" data-speed="5">Normal 5s</button>
-              <button type="button" class="preset-pill" data-speed="8">Suspense 8s</button>
+            <span class="speed-title">
+              ⏱ Spin Speed
+              <span id="speedBadge" class="speed-value-badge">5.0s</span>
+            </span>
+            <div class="speed-presets">
+              <button class="preset-pill" data-speed="2">Fast 2s</button>
+              <button class="preset-pill active" data-speed="5">Normal 5s</button>
+              <button class="preset-pill" data-speed="8">Suspense 8s</button>
             </div>
           </div>
           <div class="speed-slider-row">
+            <button id="speedMinusBtn" class="step-btn" title="Decrease 0.5s">−</button>
             <span class="speed-bound">2s</span>
-            <input type="range" id="spinSpeedSlider" class="range-slider" min="2" max="10" step="0.5" value="5" aria-label="Spin duration in seconds" />
+            <input id="speedSlider" class="range-slider" type="range" min="2" max="10" step="0.5" value="5" />
             <span class="speed-bound">10s</span>
+            <button id="speedPlusBtn" class="step-btn" title="Increase 0.5s">＋</button>
           </div>
         </div>
 
-        <div class="shortcut-hint">
-          Shortcuts: <span class="kbd">Space</span> Spin &nbsp;•&nbsp; <span class="kbd">F</span> Presentation Mode &nbsp;•&nbsp; <span class="kbd">Ctrl+S</span> Save
-        </div>
+        <p class="shortcut-hint">
+          Shortcuts: <span class="kbd">Space</span> Spin • <span class="kbd">F</span> Presentation Mode • <span class="kbd">Ctrl+S</span> Save
+        </p>
       </section>
 
-      <!-- RIGHT PANEL: STUDENT & HISTORY MANAGEMENT -->
-      <aside class="side-panel" aria-label="Student Management">
-        <div class="tabs-nav" role="tablist">
-          <button class="tab-btn active" data-tab="students" role="tab" aria-selected="true">
-            Active <span class="tab-badge" id="badgeStudents">0</span>
+      <!-- RIGHT PANEL: MANAGEMENT TABS -->
+      <aside class="side-panel">
+        <nav class="tabs-nav">
+          <button class="tab-btn active" data-tab="students">
+            Students <span id="tabStudentsBadge" class="tab-badge">0</span>
           </button>
-          <button class="tab-btn" data-tab="eliminated" role="tab" aria-selected="false">
-            Eliminated <span class="tab-badge" id="badgeEliminated">0</span>
+          <button class="tab-btn" data-tab="history">
+            History <span id="tabHistoryBadge" class="tab-badge">0</span>
           </button>
-          <button class="tab-btn" data-tab="history" role="tab" aria-selected="false">
-            History <span class="tab-badge" id="badgeHistory">0</span>
+          <button class="tab-btn" data-tab="backup">
+            Backup
           </button>
-        </div>
+        </nav>
 
-        <!-- TAB 1: ACTIVE STUDENTS -->
+        <!-- TAB 1: STUDENTS -->
         <div id="tab-students" class="tab-content active">
           <div class="panel-toolbar">
-            <form id="quickAddForm" class="quick-add-row">
-              <input type="text" id="quickAddInput" class="text-input" placeholder="Add a student name..." autocomplete="off" />
-              <button type="submit" class="btn btn-primary">Add</button>
+            <form id="addStudentForm" class="input-row">
+              <input id="newStudentInput" class="text-input" type="text" placeholder="Add student name..." autocomplete="off" />
+              <button type="submit" class="btn btn-primary btn-sm">Add</button>
             </form>
-            <div class="toolbar-actions">
-              <button id="btnOpenPaste" class="btn btn-secondary" style="flex:1;">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></svg>
-                <span>Paste from Excel / Bulk Add</span>
-              </button>
-              <button id="btnShuffle" class="btn btn-secondary" title="Shuffle Wheel Slice Order">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
-                <span>Shuffle</span>
-              </button>
+            <div class="input-row">
+              <input id="searchInput" class="text-input" type="search" placeholder="Filter students..." />
+              <button id="openBulkInlineBtn" type="button" class="btn btn-secondary btn-sm">📋 Bulk</button>
             </div>
           </div>
-          <div id="activeList" class="list-scroll"></div>
+          <div id="studentList" class="scroll-list"></div>
         </div>
 
-        <!-- TAB 2: ELIMINATED STUDENTS -->
-        <div id="tab-eliminated" class="tab-content">
-          <div class="panel-toolbar">
-            <div class="toolbar-actions">
-              <button id="btnUndoTab" class="btn btn-secondary" style="flex:1;" disabled>Undo Last</button>
-              <button id="btnRestoreAllTab" class="btn btn-primary" style="flex:1;">Reset Round</button>
-            </div>
-          </div>
-          <div id="eliminatedList" class="list-scroll"></div>
-        </div>
-
-        <!-- TAB 3: SPIN HISTORY -->
+        <!-- TAB 2: HISTORY -->
         <div id="tab-history" class="tab-content">
           <div class="panel-toolbar">
-            <div class="toolbar-actions" style="justify-content: space-between; align-items: center;">
-              <span style="font-size:0.84rem; color:var(--text-secondary); font-weight:600;">Chronological Pick Log</span>
-              <button id="btnClearHistory" class="btn btn-danger-soft btn-sm">Clear History</button>
+            <div class="input-row" style="justify-content: space-between;">
+              <span class="manage-label">Recent Picks</span>
+              <button id="clearHistoryBtn" class="btn btn-danger-soft btn-sm">Clear History</button>
             </div>
           </div>
-          <div id="historyList" class="list-scroll"></div>
+          <div id="historyList" class="scroll-list"></div>
+        </div>
+
+        <!-- TAB 3: BACKUP & ACTIONS -->
+        <div id="tab-backup" class="tab-content">
+          <div class="manage-section">
+            <div class="manage-card">
+              <span class="manage-label">Class Roster Actions</span>
+              <div class="btn-group-wrap">
+                <button id="markAllActiveBtn" class="btn btn-success btn-sm">Mark All Active</button>
+                <button id="clearStudentsBtn" class="btn btn-danger-soft btn-sm">Clear Class</button>
+              </div>
+            </div>
+
+            <div class="manage-card">
+              <span class="manage-label">Backup & Restore (.json)</span>
+              <p class="manage-hint">Export all your classes and student lists as a backup file, or import an existing backup anytime.</p>
+              <div class="btn-group-wrap">
+                <button id="exportJsonBtn" class="btn btn-primary btn-sm">⬇ Export Backup</button>
+                <button id="importJsonBtn" class="btn btn-secondary btn-sm">⬆ Import Backup</button>
+                <input id="importFileInput" type="file" accept=".json" hidden />
+              </div>
+            </div>
+          </div>
         </div>
       </aside>
     </main>
   </div>
 
-  <!-- FLOATING BAR FOR PRESENTATION MODE -->
-  <div class="pres-floating-bar" id="presFloatingBar">
-    <span class="pres-class-badge" id="presClassBadge">Class 5th B • 8</span>
-    <button id="presBtnSpin" class="btn btn-primary">Spin</button>
-    <button id="presBtnUndo" class="btn btn-secondary" disabled>Undo</button>
-    <button id="presBtnMute" class="btn-icon" title="Toggle Sound"></button>
-    <button id="presBtnExit" class="btn btn-danger-soft">Exit (F / Esc)</button>
+  <!-- FLOATING PRESENTATION MODE BAR (Hidden unless body.presentation-mode) -->
+  <div id="presentationBar" class="presentation-bar">
+    <span id="presClassInfo" class="pres-class-info">Class 5th B • 0</span>
+    <button id="presSpinBtn" class="btn btn-primary btn-sm">Spin</button>
+    <button id="presUndoBtn" class="btn btn-secondary btn-sm" disabled>Undo</button>
+    <button id="presExitBtn" class="btn btn-danger-soft btn-sm">Exit (F / Esc)</button>
   </div>
 
-  <!-- =========================================================================
-       MODAL 1: DIRECT EXCEL / GOOGLE SHEETS BULK PASTE
-       ========================================================================= -->
-  <div class="modal-backdrop" id="pasteModal">
+  <!-- PASTE FROM EXCEL / BULK ADD MODAL -->
+  <div id="bulkModal" class="modal-overlay" role="dialog" aria-modal="true">
     <div class="modal-card">
       <div class="modal-header">
         <h2 class="modal-title">Paste from Excel / Bulk Add</h2>
-        <button class="btn-icon" data-close-modal="pasteModal" aria-label="Close">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
-        </button>
+        <button id="closeBulkModalBtn" class="btn-icon" aria-label="Close">✕</button>
       </div>
-      <div class="modal-body">
-        <p style="font-size:0.88rem; color:var(--text-secondary);">
-          Copy a column or table of names directly from Excel or Google Sheets and paste it below. Each line becomes its own slice.
-        </p>
-        <textarea id="pasteTextarea" class="paste-area" placeholder="Example:&#10;1. Ali&#10;02 - Sara&#10;3&#9;Zaid&#10;Priya Patel"></textarea>
-        <label class="checkbox-row">
-          <input type="checkbox" id="chkSmartCleanup" checked />
-          <span>
-            <strong>Smart Excel Cleanup (Recommended)</strong><br />
-            <span style="color:var(--text-secondary); font-size:0.82rem;">Strips leading roll numbers (e.g. "1. Ali", "02 - Sara", "3→Zaid"), extracts names from tab-separated columns, trims whitespace, skips blank rows &amp; headers, and removes duplicates.</span>
-          </span>
+      <p class="manage-hint">
+        Copy a column or table of names directly from Excel or Google Sheets and paste it below. Each line becomes its own slice.
+      </p>
+      <textarea id="bulkInput" class="bulk-textarea" placeholder="Example:&#10;1. Ali&#10;02 - Sara&#10;3 → Zaid"></textarea>
+
+      <label class="checkbox-card">
+        <input type="checkbox" id="smartCleanupCheck" checked />
+        <div>
+          <div class="manage-label">Smart Excel Cleanup (Recommended)</div>
+          <div class="manage-hint">
+            Strips leading roll numbers (e.g. "1. Ali", "02 - Sara", "3 → Zaid"), extracts names from tab-separated columns, trims whitespace, skips blank rows &amp; headers, and removes duplicates.
+          </div>
+        </div>
+      </label>
+
+      <div class="radio-row">
+        <label class="radio-option">
+          <input type="radio" name="bulkMode" value="append" checked />
+          <span>Append to current class</span>
         </label>
-        <div class="radio-group">
-          <label><input type="radio" name="pasteMode" value="append" checked /> Append to current class</label>
-          <label><input type="radio" name="pasteMode" value="replace" /> Replace current class</label>
+        <label class="radio-option">
+          <input type="radio" name="bulkMode" value="replace" />
+          <span>Replace current class</span>
+        </label>
+      </div>
+
+      <div class="modal-footer-end">
+        <button id="cancelBulkBtn" class="btn btn-secondary btn-sm">Cancel</button>
+        <button id="applyBulkBtn" class="btn btn-primary btn-sm">Add Names</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- WINNER MODAL WITH COUNTDOWN TIMER -->
+  <div id="winnerModal" class="modal-overlay" role="dialog" aria-modal="true">
+    <div class="modal-card centered">
+      <div class="winner-eyebrow">🎉 Selected Student</div>
+      <div id="winnerNameDisplay" class="winner-name">Student Name</div>
+
+      <div class="timer-box">
+        <div id="timerDisplay" class="timer-display">00:30</div>
+        <div class="btn-group-wrap" style="justify-content:center;">
+          <button class="preset-pill timer-preset" data-sec="15">15s</button>
+          <button class="preset-pill timer-preset active" data-sec="30">30s</button>
+          <button class="preset-pill timer-preset" data-sec="60">60s</button>
+          <button id="timerToggleBtn" class="btn btn-primary btn-sm">▶ Start</button>
+          <button id="timerResetBtn" class="btn btn-secondary btn-sm">↺</button>
         </div>
       </div>
-      <div class="modal-footer">
-        <button class="btn btn-secondary" data-close-modal="pasteModal">Cancel</button>
-        <button id="btnConfirmPaste" class="btn btn-primary">Import Names</button>
+
+      <div class="modal-actions">
+        <button id="modalKeepBtn" class="btn btn-primary">Keep Active</button>
+        <button id="modalEliminateBtn" class="btn btn-danger">Eliminate</button>
+        <button id="modalAbsentBtn" class="btn btn-secondary">Mark Absent</button>
       </div>
     </div>
   </div>
-
-  <!-- =========================================================================
-       MODAL 2: BIG WINNER POP-UP WITH BUILT-IN COUNTDOWN TIMER
-       ========================================================================= -->
-  <div class="modal-backdrop" id="winnerModal">
-    <div class="modal-card winner-card">
-      <div class="winner-scroll">
-        <div class="winner-eyebrow" id="winnerEyebrow">Selected Student</div>
-        <div class="winner-name" id="winnerNameDisplay">Student Name</div>
-        <div class="winner-status-pill" id="winnerStatusPill">Auto-Eliminated from Wheel</div>
-
-        <!-- BUILT-IN COUNTDOWN TIMER -->
-        <div class="timer-box" aria-label="Winner Countdown Timer">
-          <div class="timer-top">
-            <span class="timer-label">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M5 3 2 6"/><path d="m22 6-3-3"/><path d="M12 2v3"/></svg>
-              Countdown Timer
-            </span>
-            <div class="timer-readout" id="timerReadout">00:30</div>
-          </div>
-
-          <div class="timer-progress-track">
-            <div class="timer-progress-fill" id="timerProgressFill"></div>
-          </div>
-
-          <div class="timer-presets-row">
-            <button type="button" class="preset-pill timer-preset" data-seconds="15">15s</button>
-            <button type="button" class="preset-pill timer-preset active" data-seconds="30">30s</button>
-            <button type="button" class="preset-pill timer-preset" data-seconds="45">45s</button>
-            <button type="button" class="preset-pill timer-preset" data-seconds="60">60s</button>
-            <div class="timer-custom-group">
-              <input type="number" id="timerCustomInput" class="timer-custom-input" min="1" max="600" placeholder="Sec" aria-label="Custom seconds" />
-              <button type="button" id="btnSetCustomTimer" class="btn btn-secondary btn-sm" style="border-radius:9999px; min-height:24px; padding:2px 9px;">Set</button>
-            </div>
-          </div>
-
-          <div class="timer-controls-row">
-            <button type="button" id="btnTimerStartPause" class="btn btn-success btn-sm" style="min-width:106px;">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-              <span>Start</span>
-            </button>
-            <button type="button" id="btnTimerReset" class="btn btn-secondary btn-sm">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
-              <span>Reset</span>
-            </button>
-          </div>
-        </div>
-
-        <!-- Winner Actions -->
-        <div class="winner-actions" id="winnerActions"></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- =========================================================================
-       MODAL 3: CUSTOM CONFIRM / PROMPT DIALOG (NO alert/confirm)
-       ========================================================================= -->
-  <div class="modal-backdrop" id="dialogModal">
-    <div class="modal-card" style="max-width: 420px;">
-      <div class="modal-header">
-        <h2 class="modal-title" id="dialogTitle">Confirm</h2>
-        <button class="btn-icon" data-close-modal="dialogModal" aria-label="Close">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
-        </button>
-      </div>
-      <div class="modal-body">
-        <p id="dialogMessage" style="font-size:0.94rem; color:var(--text-secondary);"></p>
-        <input type="text" id="dialogInput" class="text-input" style="display:none;" autocomplete="off" />
-      </div>
-      <div class="modal-footer">
-        <button class="btn btn-secondary" data-close-modal="dialogModal">Cancel</button>
-        <button id="dialogConfirmBtn" class="btn btn-primary">Confirm</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- Toast Container -->
-  <div class="toast-container" id="toastContainer"></div>
 
   <script>
-    /* =========================================================================
-       CLASSROOM SPIN WHEEL - OFFLINE SINGLE-FILE APPLICATION
-       ========================================================================= */
-    (function () {
-      'use strict';
-
-      const STORAGE_KEY = 'classroom_spin_wheel_v3';
-
-      // Vibrant, high-contrast slice palettes
-      const PALETTES = {
-        dark: [
-          '#e11d48', '#ea580c', '#d97706', '#059669', '#0891b2',
-          '#2563eb', '#4f46e5', '#7c3aed', '#db2777', '#0d9488'
-        ],
-        light: [
-          '#ef4444', '#f97316', '#f59e0b', '#10b981', '#06b6d4',
-          '#3b82f6', '#6366f1', '#8b5cf6', '#ec4899', '#14b8a6'
-        ]
-      };
-
-      // 8 sample names for immediate testing
-      const SAMPLE_NAMES = [
-        'Aarav Sharma', 'Zoya Khan', 'Liam Chen', 'Priya Patel',
-        'Omar Hassan', 'Maya Lin', 'Ananya Verma', 'Noah Brooks'
+    (() => {
+      const STORAGE_KEY = "classroom_spin_wheel_v2";
+      const SLICE_COLORS = [
+        "#6366f1", "#ec4899", "#10b981", "#f59e0b",
+        "#06b6d4", "#8b5cf6", "#ef4444", "#14b8a6",
+        "#f97316", "#3b82f6", "#84cc16", "#d946ef"
       ];
 
-      const ICONS = {
-        soundOn: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`,
-        soundOff: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>`,
-        moon: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`,
-        sun: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>`,
-        play: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>`,
-        pause: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></svg>`,
-        save: `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>`,
-        check: `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>`
-      };
+      const defaultState = () => ({
+        theme: "dark",
+        sound: true,
+        autosave: true,
+        autoEliminate: false,
+        spinDuration: 5,
+        activeClassId: "class-5b",
+        classes: [
+          {
+            id: "class-5b",
+            name: "Class 5th B",
+            students: [
+              { id: "s1", name: "Ali", status: "active" },
+              { id: "s2", name: "Sara", status: "active" },
+              { id: "s3", name: "Zaid", status: "active" },
+              { id: "s4", name: "Ayesha", status: "active" },
+              { id: "s5", name: "Bilal", status: "active" },
+              { id: "s6", name: "Fatima", status: "active" },
+              { id: "s7", name: "Hamza", status: "active" },
+              { id: "s8", name: "Maryam", status: "active" }
+            ],
+            history: []
+          }
+        ]
+      });
 
-      // =======================================================================
-      // APPLICATION STATE
-      // =======================================================================
-      let state = null;
-      let currentAngle = 0; // Radians
+      let state = loadState();
       let isSpinning = false;
-      let pointerKick = 0;
+      let currentRotation = 0;
+      let lastWinnerId = null;
+      let undoStack = []; // stores { classId, studentId, prevStatus, historyId }
       let audioCtx = null;
-      let activeDialogCallback = null;
-      let latestWinnerContext = null;
 
-      // Manual / Auto Save Tracking
-      let hasUnsavedChanges = false;
-      let saveFeedbackTimer = null;
+      // Countdown Timer state
+      let timerDefaultSec = 30;
+      let timerRemaining = 30;
+      let timerInterval = null;
 
-      // Winner Countdown Timer State
-      const timer = {
-        totalSeconds: 30,
-        remainingMs: 30000,
-        running: false,
-        intervalId: null,
-        lastTickTime: 0,
-        lastWholeSecond: 30
+      const el = {
+        html: document.documentElement,
+        body: document.body,
+        classSelect: document.getElementById("classSelect"),
+        addClassBtn: document.getElementById("addClassBtn"),
+        renameClassBtn: document.getElementById("renameClassBtn"),
+        deleteClassBtn: document.getElementById("deleteClassBtn"),
+        saveBtn: document.getElementById("saveBtn"),
+        lastSavedText: document.getElementById("lastSavedText"),
+        autosaveCheck: document.getElementById("autosaveCheck"),
+        openBulkModalBtn: document.getElementById("openBulkModalBtn"),
+        openBulkInlineBtn: document.getElementById("openBulkInlineBtn"),
+        presModeBtn: document.getElementById("presModeBtn"),
+        soundToggleBtn: document.getElementById("soundToggleBtn"),
+        themeToggleBtn: document.getElementById("themeToggleBtn"),
+        countActive: document.getElementById("countActive"),
+        countAbsent: document.getElementById("countAbsent"),
+        countEliminated: document.getElementById("countEliminated"),
+        autoEliminateCheck: document.getElementById("autoEliminateCheck"),
+        canvas: document.getElementById("wheelCanvas"),
+        centerSpinBtn: document.getElementById("centerSpinBtn"),
+        spinBtn: document.getElementById("spinBtn"),
+        undoBtn: document.getElementById("undoBtn"),
+        shuffleBtn: document.getElementById("shuffleBtn"),
+        resetRoundBtn: document.getElementById("resetRoundBtn"),
+        speedSlider: document.getElementById("speedSlider"),
+        speedMinusBtn: document.getElementById("speedMinusBtn"),
+        speedPlusBtn: document.getElementById("speedPlusBtn"),
+        speedBadge: document.getElementById("speedBadge"),
+        presetPills: document.querySelectorAll(".speed-presets .preset-pill"),
+        tabBtns: document.querySelectorAll(".tab-btn"),
+        tabContents: document.querySelectorAll(".tab-content"),
+        tabStudentsBadge: document.getElementById("tabStudentsBadge"),
+        tabHistoryBadge: document.getElementById("tabHistoryBadge"),
+        addStudentForm: document.getElementById("addStudentForm"),
+        newStudentInput: document.getElementById("newStudentInput"),
+        searchInput: document.getElementById("searchInput"),
+        studentList: document.getElementById("studentList"),
+        historyList: document.getElementById("historyList"),
+        clearHistoryBtn: document.getElementById("clearHistoryBtn"),
+        markAllActiveBtn: document.getElementById("markAllActiveBtn"),
+        clearStudentsBtn: document.getElementById("clearStudentsBtn"),
+        exportJsonBtn: document.getElementById("exportJsonBtn"),
+        importJsonBtn: document.getElementById("importJsonBtn"),
+        importFileInput: document.getElementById("importFileInput"),
+        // Presentation bar
+        presClassInfo: document.getElementById("presClassInfo"),
+        presSpinBtn: document.getElementById("presSpinBtn"),
+        presUndoBtn: document.getElementById("presUndoBtn"),
+        presExitBtn: document.getElementById("presExitBtn"),
+        // Bulk Modal
+        bulkModal: document.getElementById("bulkModal"),
+        closeBulkModalBtn: document.getElementById("closeBulkModalBtn"),
+        cancelBulkBtn: document.getElementById("cancelBulkBtn"),
+        applyBulkBtn: document.getElementById("applyBulkBtn"),
+        bulkInput: document.getElementById("bulkInput"),
+        smartCleanupCheck: document.getElementById("smartCleanupCheck"),
+        // Winner Modal & Timer
+        winnerModal: document.getElementById("winnerModal"),
+        winnerNameDisplay: document.getElementById("winnerNameDisplay"),
+        timerDisplay: document.getElementById("timerDisplay"),
+        timerPresets: document.querySelectorAll(".timer-preset"),
+        timerToggleBtn: document.getElementById("timerToggleBtn"),
+        timerResetBtn: document.getElementById("timerResetBtn"),
+        modalKeepBtn: document.getElementById("modalKeepBtn"),
+        modalEliminateBtn: document.getElementById("modalEliminateBtn"),
+        modalAbsentBtn: document.getElementById("modalAbsentBtn")
       };
 
-      // DOM References
-      const els = {
-        classSelect: document.getElementById('classSelect'),
-        btnNewClass: document.getElementById('btnNewClass'),
-        btnRenameClass: document.getElementById('btnRenameClass'),
-        btnDeleteClass: document.getElementById('btnDeleteClass'),
-
-        btnManualSave: document.getElementById('btnManualSave'),
-        lastSavedLabel: document.getElementById('lastSavedLabel'),
-        toggleAutoSave: document.getElementById('toggleAutoSave'),
-
-        btnMute: document.getElementById('btnMute'),
-        btnTheme: document.getElementById('btnTheme'),
-        btnPresent: document.getElementById('btnPresent'),
-        btnExport: document.getElementById('btnExport'),
-        btnImport: document.getElementById('btnImport'),
-        importFileInput: document.getElementById('importFileInput'),
-
-        countActive: document.getElementById('countActive'),
-        countAbsent: document.getElementById('countAbsent'),
-        countEliminated: document.getElementById('countEliminated'),
-        toggleAutoEliminate: document.getElementById('toggleAutoEliminate'),
-        autoEliminateLabel: document.getElementById('autoEliminateLabel'),
-
-        wheelContainer: document.getElementById('wheelContainer'),
-        wheelCanvas: document.getElementById('wheelCanvas'),
-        centerSpinBtn: document.getElementById('centerSpinBtn'),
-        btnSpinMain: document.getElementById('btnSpinMain'),
-        btnUndo: document.getElementById('btnUndo'),
-        btnResetRound: document.getElementById('btnResetRound'),
-
-        spinSpeedSlider: document.getElementById('spinSpeedSlider'),
-        speedValueLabel: document.getElementById('speedValueLabel'),
-        speedPresetBtns: document.querySelectorAll('.speed-presets .preset-pill'),
-
-        badgeStudents: document.getElementById('badgeStudents'),
-        badgeEliminated: document.getElementById('badgeEliminated'),
-        badgeHistory: document.getElementById('badgeHistory'),
-        quickAddForm: document.getElementById('quickAddForm'),
-        quickAddInput: document.getElementById('quickAddInput'),
-        btnOpenPaste: document.getElementById('btnOpenPaste'),
-        btnShuffle: document.getElementById('btnShuffle'),
-        activeList: document.getElementById('activeList'),
-        eliminatedList: document.getElementById('eliminatedList'),
-        historyList: document.getElementById('historyList'),
-        btnUndoTab: document.getElementById('btnUndoTab'),
-        btnRestoreAllTab: document.getElementById('btnRestoreAllTab'),
-        btnClearHistory: document.getElementById('btnClearHistory'),
-
-        presClassBadge: document.getElementById('presClassBadge'),
-        presBtnSpin: document.getElementById('presBtnSpin'),
-        presBtnUndo: document.getElementById('presBtnUndo'),
-        presBtnMute: document.getElementById('presBtnMute'),
-        presBtnExit: document.getElementById('presBtnExit'),
-
-        pasteModal: document.getElementById('pasteModal'),
-        pasteTextarea: document.getElementById('pasteTextarea'),
-        chkSmartCleanup: document.getElementById('chkSmartCleanup'),
-        btnConfirmPaste: document.getElementById('btnConfirmPaste'),
-
-        winnerModal: document.getElementById('winnerModal'),
-        winnerEyebrow: document.getElementById('winnerEyebrow'),
-        winnerNameDisplay: document.getElementById('winnerNameDisplay'),
-        winnerStatusPill: document.getElementById('winnerStatusPill'),
-        winnerActions: document.getElementById('winnerActions'),
-
-        timerReadout: document.getElementById('timerReadout'),
-        timerProgressFill: document.getElementById('timerProgressFill'),
-        timerPresetBtns: document.querySelectorAll('.timer-preset'),
-        timerCustomInput: document.getElementById('timerCustomInput'),
-        btnSetCustomTimer: document.getElementById('btnSetCustomTimer'),
-        btnTimerStartPause: document.getElementById('btnTimerStartPause'),
-        btnTimerReset: document.getElementById('btnTimerReset'),
-
-        dialogModal: document.getElementById('dialogModal'),
-        dialogTitle: document.getElementById('dialogTitle'),
-        dialogMessage: document.getElementById('dialogMessage'),
-        dialogInput: document.getElementById('dialogInput'),
-        dialogConfirmBtn: document.getElementById('dialogConfirmBtn'),
-
-        confettiCanvas: document.getElementById('confettiCanvas'),
-        toastContainer: document.getElementById('toastContainer')
-      };
+      const ctx = el.canvas.getContext("2d");
 
       // =======================================================================
-      // STORAGE, MANUAL SAVE & AUTO-SAVE ENGINE
+      // STORAGE & STATE
       // =======================================================================
-      function uid(prefix = 'id') {
-        return `${prefix}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 7)}`;
-      }
-
-      function formatTimeHHMMSS(dateObj) {
-        const d = dateObj instanceof Date ? dateObj : new Date(dateObj);
-        if (isNaN(d.getTime())) return '--:--:--';
-        return d.toTimeString().slice(0, 8);
-      }
-
-      function createDefaultState() {
-        const classId = uid('cls');
-        return {
-          theme: 'dark',
-          muted: false,
-          autoSave: true,
-          lastSavedAt: null,
-          spinDuration: 5,
-          defaultTimerSeconds: 30,
-          activeClassId: classId,
-          classes: [
-            {
-              id: classId,
-              name: 'Class 5th B',
-              autoEliminate: true,
-              students: SAMPLE_NAMES.map(name => ({
-                id: uid('stu'),
-                name,
-                status: 'active',
-                absent: false
-              })),
-              history: [],
-              undoStack: []
-            }
-          ]
-        };
-      }
-
       function loadState() {
         try {
-          const raw =
-            localStorage.getItem(STORAGE_KEY) ||
-            localStorage.getItem('classroom_spin_wheel_v2') ||
-            localStorage.getItem('classroom_spin_wheel_v1');
-          if (!raw) return createDefaultState();
-
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return defaultState();
           const parsed = JSON.parse(raw);
-          if (!parsed || !Array.isArray(parsed.classes) || parsed.classes.length === 0) {
-            return createDefaultState();
-          }
-          parsed.classes.forEach(c => {
-            c.students = Array.isArray(c.students) ? c.students : [];
-            c.history = Array.isArray(c.history) ? c.history : [];
-            c.undoStack = Array.isArray(c.undoStack) ? c.undoStack : [];
-            if (typeof c.autoEliminate !== 'boolean') c.autoEliminate = true;
-          });
-          if (!parsed.classes.some(c => c.id === parsed.activeClassId)) {
-            parsed.activeClassId = parsed.classes[0].id;
-          }
-          const dur = Number(parsed.spinDuration);
-          parsed.spinDuration = (Number.isFinite(dur) && dur >= 2 && dur <= 10) ? dur : 5;
-          const tSec = Number(parsed.defaultTimerSeconds);
-          parsed.defaultTimerSeconds = (Number.isFinite(tSec) && tSec >= 1 && tSec <= 600) ? tSec : 30;
-          parsed.theme = parsed.theme === 'light' ? 'light' : 'dark';
-          parsed.muted = Boolean(parsed.muted);
-          parsed.autoSave = typeof parsed.autoSave === 'boolean' ? parsed.autoSave : true;
-          parsed.lastSavedAt = parsed.lastSavedAt || null;
-          return parsed;
-        } catch (err) {
-          console.error('Failed to load state:', err);
-          return createDefaultState();
+          if (!parsed.classes || !parsed.classes.length) return defaultState();
+          return { ...defaultState(), ...parsed };
+        } catch {
+          return defaultState();
         }
       }
 
-      // Actually writes state to localStorage
-      function writeToStorage({ manual = false } = {}) {
+      function persistState(showFlash = false) {
         try {
-          const nowIso = new Date().toISOString();
-          state.lastSavedAt = nowIso;
           localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-          hasUnsavedChanges = false;
-          updateSaveUI({ showSavedAnimation: manual });
-          if (manual) {
-            showToast('All changes saved!', 'success');
-          }
-          return true;
-        } catch (err) {
-          console.error('Failed to save state:', err);
-          showToast('Storage warning: Could not save to browser storage.');
-          return false;
+        } catch {}
+        const now = new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" });
+        el.lastSavedText.textContent = `Saved ${now}`;
+        el.lastSavedText.classList.remove("unsaved");
+        el.saveBtn.classList.remove("is-unsaved");
+        if (showFlash) {
+          el.saveBtn.classList.add("is-saved");
+          el.saveBtn.textContent = "Saved ✓";
+          setTimeout(() => {
+            el.saveBtn.classList.remove("is-saved");
+            el.saveBtn.textContent = "Save";
+          }, 1200);
         }
       }
 
-      // Called whenever any app state changes
-      function markStateChanged() {
-        if (state.autoSave) {
-          writeToStorage({ manual: false });
+      function markChanged() {
+        if (state.autosave) {
+          persistState(false);
         } else {
-          hasUnsavedChanges = true;
-          updateSaveUI({ showSavedAnimation: false });
-        }
-      }
-
-      function updateSaveUI({ showSavedAnimation = false } = {}) {
-        els.toggleAutoSave.checked = state.autoSave;
-
-        if (saveFeedbackTimer) {
-          clearTimeout(saveFeedbackTimer);
-          saveFeedbackTimer = null;
-        }
-
-        if (showSavedAnimation) {
-          els.btnManualSave.classList.remove('is-unsaved');
-          els.btnManualSave.classList.add('is-saved');
-          els.btnManualSave.innerHTML = `${ICONS.check}<span>Saved ✓</span>`;
-          els.lastSavedLabel.classList.remove('unsaved');
-          els.lastSavedLabel.textContent = `Last saved: ${formatTimeHHMMSS(state.lastSavedAt)}`;
-
-          saveFeedbackTimer = setTimeout(() => {
-            els.btnManualSave.classList.remove('is-saved');
-            updateSaveUI({ showSavedAnimation: false });
-          }, 1800);
-          return;
-        }
-
-        els.btnManualSave.classList.remove('is-saved');
-        if (hasUnsavedChanges) {
-          els.btnManualSave.classList.add('is-unsaved');
-          els.btnManualSave.innerHTML = `${ICONS.save}<span>Unsaved*</span>`;
-          els.lastSavedLabel.classList.add('unsaved');
-          els.lastSavedLabel.textContent = state.lastSavedAt
-            ? `Unsaved • Last: ${formatTimeHHMMSS(state.lastSavedAt)}`
-            : 'Unsaved changes';
-        } else {
-          els.btnManualSave.classList.remove('is-unsaved');
-          els.btnManualSave.innerHTML = `${ICONS.save}<span>Save</span>`;
-          els.lastSavedLabel.classList.remove('unsaved');
-          els.lastSavedLabel.textContent = state.lastSavedAt
-            ? `Last saved: ${formatTimeHHMMSS(state.lastSavedAt)}`
-            : 'Not saved yet';
+          el.saveBtn.classList.add("is-unsaved");
+          el.lastSavedText.textContent = "Unsaved";
+          el.lastSavedText.classList.add("unsaved");
         }
       }
 
@@ -2460,875 +1551,759 @@
         return state.classes.find(c => c.id === state.activeClassId) || state.classes[0];
       }
 
-      function getWheelStudents(cls = getCurrentClass()) {
-        return cls.students.filter(s => s.status === 'active' && !s.absent);
+      function getActiveStudents() {
+        return getCurrentClass().students.filter(s => s.status === "active");
       }
 
-      function getSliceColor(index, total) {
-        const palette = PALETTES[state.theme] || PALETTES.dark;
-        if (total > 1 && index === total - 1 && (index % palette.length) === 0) {
-          return palette[Math.floor(palette.length / 2)];
-        }
-        return palette[index % palette.length];
-      }
-
-      function escapeHtml(str) {
-        const div = document.createElement('div');
-        div.textContent = str;
-        return div.innerHTML;
-      }
-
-      function showToast(message, variant = 'default') {
-        const toast = document.createElement('div');
-        toast.className = `toast ${variant === 'success' ? 'toast-success' : ''}`;
-        toast.innerHTML = variant === 'success'
-          ? `${ICONS.check}<span>${escapeHtml(message)}</span>`
-          : `<span>${escapeHtml(message)}</span>`;
-        els.toastContainer.appendChild(toast);
-        setTimeout(() => {
-          toast.style.opacity = '0';
-          toast.style.transform = 'translateX(20px)';
-          toast.style.transition = 'all 0.2s ease';
-          setTimeout(() => toast.remove(), 220);
-        }, 3000);
+      function uid() {
+        return Math.random().toString(36).slice(2, 9);
       }
 
       // =======================================================================
-      // WEB AUDIO API SOUND SYNTHESIS (ZERO EXTERNAL AUDIO FILES)
+      // SMART EXCEL CLEANUP
+      // =======================================================================
+      function parseBulkNames(rawText, useSmartCleanup) {
+        const lines = rawText.split(/\r?\n/);
+        const headerSet = new Set(["name", "names", "student", "student name", "students", "roll", "roll no", "roll no.", "sl no", "s.no", "sr no", "id"]);
+        const seen = new Set();
+        const result = [];
+
+        for (let line of lines) {
+          if (!line.trim()) continue;
+
+          if (useSmartCleanup) {
+            // If pasted from multi-column Excel/Sheets (tab-separated), pick best non-numeric cell
+            if (line.includes("\t")) {
+              const cells = line.split("\t").map(c => c.trim()).filter(Boolean);
+              const textCell = cells.find(c => /[a-zA-Z\u0600-\u06FF\u0900-\u097F]/.test(c)) || cells[0] || "";
+              line = textCell;
+            }
+            // Strip leading roll numbers like "1. Ali", "02 - Sara", "3 → Zaid", "4) Hamza"
+            line = line.replace(/^\s*\d+\s*[\.\-\)\]\:\→\-\–\—\|]+\s*/u, "").trim();
+            // Strip surrounding quotes
+            line = line.replace(/^["']+|["']+$/g, "").trim();
+            if (!line) continue;
+            // Skip common header rows
+            if (headerSet.has(line.toLowerCase())) continue;
+            // Deduplicate (case-insensitive)
+            const key = line.toLowerCase();
+            if (seen.has(key)) continue;
+            seen.add(key);
+            result.push(line);
+          } else {
+            const cleaned = line.trim();
+            if (cleaned) result.push(cleaned);
+          }
+        }
+        return result;
+      }
+
+      // =======================================================================
+      // SOUND EFFECTS
       // =======================================================================
       function ensureAudio() {
-        if (state.muted) return null;
-        try {
-          if (!audioCtx) {
-            const AudioContextClass = window.AudioContext || window.webkitAudioContext;
-            if (!AudioContextClass) return null;
-            audioCtx = new AudioContextClass();
-          }
-          if (audioCtx.state === 'suspended') {
-            audioCtx.resume();
-          }
-          return audioCtx;
-        } catch (e) {
-          return null;
+        if (!state.sound) return null;
+        if (!audioCtx) {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (AC) audioCtx = new AC();
         }
+        if (audioCtx && audioCtx.state === "suspended") audioCtx.resume();
+        return audioCtx;
       }
 
       function playTick() {
-        const ctx = ensureAudio();
-        if (!ctx) return;
-        try {
-          const now = ctx.currentTime;
-          const osc = ctx.createOscillator();
-          const gain = ctx.createGain();
-          osc.type = 'triangle';
-          osc.frequency.setValueAtTime(880, now);
-          osc.frequency.exponentialRampToValueAtTime(240, now + 0.032);
-          gain.gain.setValueAtTime(0.16, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.035);
-          osc.connect(gain);
-          gain.connect(ctx.destination);
-          osc.start(now);
-          osc.stop(now + 0.038);
-        } catch (e) { /* ignore */ }
+        const ac = ensureAudio();
+        if (!ac) return;
+        const osc = ac.createOscillator();
+        const gain = ac.createGain();
+        osc.type = "triangle";
+        osc.frequency.setValueAtTime(640, ac.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(220, ac.currentTime + 0.032);
+        gain.gain.setValueAtTime(0.08, ac.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ac.currentTime + 0.032);
+        osc.connect(gain).connect(ac.destination);
+        osc.start();
+        osc.stop(ac.currentTime + 0.036);
       }
 
-      function playWinFanfare() {
-        const ctx = ensureAudio();
-        if (!ctx) return;
-        try {
-          const now = ctx.currentTime;
-          const notes = [523.25, 659.25, 783.99, 1046.5];
-          notes.forEach((freq, i) => {
-            const start = now + i * 0.095;
-            const osc = ctx.createOscillator();
-            const gain = ctx.createGain();
-            osc.type = i === notes.length - 1 ? 'triangle' : 'sine';
-            osc.frequency.setValueAtTime(freq, start);
-            const dur = i === notes.length - 1 ? 0.65 : 0.28;
-            gain.gain.setValueAtTime(0.001, start);
-            gain.gain.linearRampToValueAtTime(0.18, start + 0.02);
-            gain.gain.exponentialRampToValueAtTime(0.001, start + dur);
-            osc.connect(gain);
-            gain.connect(ctx.destination);
-            osc.start(start);
-            osc.stop(start + dur + 0.02);
-          });
-        } catch (e) { /* ignore */ }
-      }
-
-      function playTimerSoftTick() {
-        const ctx = ensureAudio();
-        if (!ctx) return;
-        try {
-          const now = ctx.currentTime;
-          const osc = ctx.createOscillator();
-          const gain = ctx.createGain();
-          osc.type = 'sine';
-          osc.frequency.setValueAtTime(660, now);
-          gain.gain.setValueAtTime(0.09, now);
-          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.08);
-          osc.connect(gain);
-          gain.connect(ctx.destination);
-          osc.start(now);
-          osc.stop(now + 0.09);
-        } catch (e) { /* ignore */ }
-      }
-
-      function playTimerBell() {
-        const ctx = ensureAudio();
-        if (!ctx) return;
-        try {
-          const now = ctx.currentTime;
-          const chimeFreqs = [880, 1318.5, 1760];
-          [0, 0.36].forEach(offset => {
-            chimeFreqs.forEach((freq, idx) => {
-              const osc = ctx.createOscillator();
-              const gain = ctx.createGain();
-              osc.type = 'sine';
-              osc.frequency.setValueAtTime(freq, now + offset);
-              const peak = idx === 0 ? 0.2 : idx === 1 ? 0.09 : 0.05;
-              gain.gain.setValueAtTime(0.001, now + offset);
-              gain.gain.linearRampToValueAtTime(peak, now + offset + 0.015);
-              gain.gain.exponentialRampToValueAtTime(0.0008, now + offset + 0.95);
-              osc.connect(gain);
-              gain.connect(ctx.destination);
-              osc.start(now + offset);
-              osc.stop(now + offset + 0.98);
-            });
-          });
-        } catch (e) { /* ignore */ }
-      }
-
-      // =======================================================================
-      // CONFETTI ANIMATION ENGINE
-      // =======================================================================
-      let confettiParticles = [];
-      let confettiRunning = false;
-
-      function launchConfetti() {
-        const canvas = els.confettiCanvas;
-        const ctx = canvas.getContext('2d');
-        const dpr = window.devicePixelRatio || 1;
-        canvas.width = window.innerWidth * dpr;
-        canvas.height = window.innerHeight * dpr;
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-        const colors = ['#ef4444', '#f59e0b', '#10b981', '#3b82f6', '#8b5cf6', '#ec4899', '#06b6d4'];
-        confettiParticles = [];
-
-        for (let i = 0; i < 135; i++) {
-          const angle = (Math.random() * Math.PI) - Math.PI;
-          const speed = 7 + Math.random() * 14;
-          confettiParticles.push({
-            x: window.innerWidth * (0.25 + Math.random() * 0.5),
-            y: window.innerHeight * 0.55,
-            vx: Math.cos(angle) * speed + (Math.random() - 0.5) * 8,
-            vy: -Math.abs(Math.sin(angle) * speed) - 4,
-            size: 6 + Math.random() * 7,
-            color: colors[i % colors.length],
-            rot: Math.random() * Math.PI * 2,
-            vrot: (Math.random() - 0.5) * 0.25,
-            alpha: 1
-          });
-        }
-
-        if (!confettiRunning) {
-          confettiRunning = true;
-          requestAnimationFrame(stepConfetti);
-        }
-      }
-
-      function stepConfetti() {
-        const canvas = els.confettiCanvas;
-        const ctx = canvas.getContext('2d');
-        ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
-
-        let alive = 0;
-        for (const p of confettiParticles) {
-          p.vy += 0.32;
-          p.vx *= 0.99;
-          p.x += p.vx;
-          p.y += p.vy;
-          p.rot += p.vrot;
-          if (p.y > window.innerHeight * 0.85) p.alpha -= 0.03;
-          if (p.alpha > 0.02 && p.y < window.innerHeight + 40) {
-            alive++;
-            ctx.save();
-            ctx.globalAlpha = Math.max(0, p.alpha);
-            ctx.translate(p.x, p.y);
-            ctx.rotate(p.rot);
-            ctx.fillStyle = p.color;
-            ctx.fillRect(-p.size / 2, -p.size * 0.32, p.size, p.size * 0.64);
-            ctx.restore();
-          }
-        }
-
-        if (alive > 0) {
-          requestAnimationFrame(stepConfetti);
-        } else {
-          confettiRunning = false;
-          ctx.clearRect(0, 0, window.innerWidth, window.innerHeight);
-        }
-      }
-
-      // =======================================================================
-      // HIGH-DPI CANVAS WHEEL RENDERING
-      // =======================================================================
-      function resizeWheelCanvas() {
-        const rect = els.wheelContainer.getBoundingClientRect();
-        const size = Math.max(220, Math.floor(Math.min(rect.width, rect.height)));
-        const dpr = window.devicePixelRatio || 1;
-        els.wheelCanvas.width = size * dpr;
-        els.wheelCanvas.height = size * dpr;
-        drawWheel();
-      }
-
-      function truncateText(ctx, text, maxWidth) {
-        if (ctx.measureText(text).width <= maxWidth) return text;
-        let t = text;
-        while (t.length > 1 && ctx.measureText(t + '…').width > maxWidth) {
-          t = t.slice(0, -1);
-        }
-        return t + '…';
-      }
-
-      function drawWheel() {
-        const canvas = els.wheelCanvas;
-        const ctx = canvas.getContext('2d');
-        const dpr = window.devicePixelRatio || 1;
-        const width = canvas.width / dpr;
-        const height = canvas.height / dpr;
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        ctx.clearRect(0, 0, width, height);
-
-        const cx = width / 2;
-        const cy = height / 2;
-        const outerR = Math.min(cx, cy) - 18;
-        const rimThickness = Math.max(10, outerR * 0.055);
-        const wheelR = outerR - rimThickness;
-
-        const styles = getComputedStyle(document.documentElement);
-        const rimColor = styles.getPropertyValue('--wheel-rim').trim() || '#0b1220';
-        const pointerColor = styles.getPropertyValue('--pointer-color').trim() || '#f43f5e';
-        const pointerStroke = styles.getPropertyValue('--pointer-stroke').trim() || '#0b1220';
-
-        const students = getWheelStudents();
-        const count = students.length;
-
-        // Outer rim with shadow
-        ctx.save();
-        ctx.beginPath();
-        ctx.arc(cx, cy, outerR, 0, Math.PI * 2);
-        ctx.shadowColor = 'rgba(0,0,0,0.32)';
-        ctx.shadowBlur = 22;
-        ctx.shadowOffsetY = 6;
-        ctx.fillStyle = rimColor;
-        ctx.fill();
-        ctx.restore();
-
-        ctx.beginPath();
-        ctx.arc(cx, cy, outerR, 0, Math.PI * 2);
-        ctx.fillStyle = rimColor;
-        ctx.fill();
-
-        // Rim accent lights
-        const studCount = 24;
-        const studR = outerR - rimThickness / 2;
-        for (let i = 0; i < studCount; i++) {
-          const a = (i / studCount) * Math.PI * 2 + currentAngle * 0.25;
-          const sx = cx + Math.cos(a) * studR;
-          const sy = cy + Math.sin(a) * studR;
-          ctx.beginPath();
-          ctx.arc(sx, sy, Math.max(2.2, rimThickness * 0.22), 0, Math.PI * 2);
-          ctx.fillStyle = (i % 2 === 0) ? '#fde047' : 'rgba(255,255,255,0.45)';
-          ctx.fill();
-        }
-
-        // Empty state
-        if (count === 0) {
-          ctx.beginPath();
-          ctx.arc(cx, cy, wheelR, 0, Math.PI * 2);
-          ctx.fillStyle = state.theme === 'dark' ? '#1e293b' : '#e2e8f0';
-          ctx.fill();
-
-          const cls = getCurrentClass();
-          const hasEliminated = cls.students.some(s => s.status === 'eliminated');
-          const hasAbsent = cls.students.some(s => s.status === 'active' && s.absent);
-          let msg = 'Add students to spin';
-          if (hasEliminated && !hasAbsent) msg = 'All students eliminated!';
-          else if (hasAbsent) msg = 'All remaining are absent';
-
-          ctx.fillStyle = state.theme === 'dark' ? '#cbd5e1' : '#475569';
-          ctx.font = `700 ${Math.max(13, wheelR * 0.085)}px Inter, sans-serif`;
-          ctx.textAlign = 'center';
-          ctx.textBaseline = 'middle';
-          ctx.fillText(msg, cx, cy - wheelR * 0.45);
-          return;
-        }
-
-        // Draw slices
-        const sliceAngle = (Math.PI * 2) / count;
-        let fontSize = Math.min(20, Math.max(9, (wheelR * 1.15) / Math.max(count * 0.52, 5.5)));
-        if (count <= 6) fontSize = Math.min(22, wheelR * 0.11);
-        else if (count <= 14) fontSize = Math.min(18, wheelR * 0.088);
-        else if (count > 40) fontSize = Math.max(8.5, Math.min(11, wheelR * 0.045));
-
-        const hubRadius = Math.max(36, wheelR * 0.22);
-        const textMaxWidth = wheelR - hubRadius - 22;
-
-        for (let i = 0; i < count; i++) {
-          const startA = currentAngle + i * sliceAngle;
-          const endA = startA + sliceAngle;
-
-          ctx.beginPath();
-          ctx.moveTo(cx, cy);
-          ctx.arc(cx, cy, wheelR, startA, endA);
-          ctx.closePath();
-          ctx.fillStyle = getSliceColor(i, count);
-          ctx.fill();
-
-          if (count > 1) {
-            ctx.strokeStyle = 'rgba(255,255,255,0.45)';
-            ctx.lineWidth = count > 35 ? 0.8 : 1.6;
-            ctx.stroke();
-          }
-
-          ctx.save();
-          ctx.translate(cx, cy);
-          ctx.rotate(startA + sliceAngle / 2);
-          ctx.fillStyle = '#ffffff';
-          ctx.font = `700 ${fontSize}px Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif`;
-          ctx.textAlign = 'right';
-          ctx.textBaseline = 'middle';
-          ctx.shadowColor = 'rgba(0, 0, 0, 0.4)';
-          ctx.shadowBlur = 3;
-          ctx.fillText(truncateText(ctx, students[i].name, textMaxWidth), wheelR - 12, 0);
-          ctx.restore();
-        }
-
-        // Inner highlight border
-        ctx.beginPath();
-        ctx.arc(cx, cy, wheelR, 0, Math.PI * 2);
-        ctx.strokeStyle = 'rgba(255,255,255,0.22)';
-        ctx.lineWidth = 3;
-        ctx.stroke();
-
-        // Pointer / Flapper at 3 o'clock (angle = 0)
-        const pTipX = cx + wheelR - 8;
-        const pBaseX = cx + outerR + 13;
-        const pHalfH = Math.max(12, outerR * 0.068);
-
-        ctx.save();
-        ctx.translate(pBaseX, cy);
-        ctx.rotate(pointerKick);
-        ctx.beginPath();
-        ctx.moveTo(pTipX - pBaseX, 0);
-        ctx.lineTo(0, -pHalfH);
-        ctx.quadraticCurveTo(6, 0, 0, pHalfH);
-        ctx.closePath();
-        ctx.shadowColor = 'rgba(0,0,0,0.4)';
-        ctx.shadowBlur = 8;
-        ctx.fillStyle = pointerColor;
-        ctx.fill();
-        ctx.lineWidth = 2.5;
-        ctx.strokeStyle = pointerStroke;
-        ctx.stroke();
-
-        ctx.beginPath();
-        ctx.arc(-2, 0, 4, 0, Math.PI * 2);
-        ctx.fillStyle = pointerStroke;
-        ctx.fill();
-        ctx.restore();
-      }
-
-      // =======================================================================
-      // SPIN PHYSICS (CONTROLLABLE SPIN SPEED 2s–10s)
-      // =======================================================================
-      function getWinnerIndexForAngle(angle, count) {
-        const sliceAngle = (Math.PI * 2) / count;
-        const normalized = (((Math.PI * 2) - (angle % (Math.PI * 2))) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2);
-        return Math.floor(normalized / sliceAngle) % count;
-      }
-
-      function setSpinDuration(seconds) {
-        const clamped = Math.min(10, Math.max(2, Math.round(seconds * 2) / 2));
-        state.spinDuration = clamped;
-        markStateChanged();
-        updateSpeedUI();
-      }
-
-      function updateSpeedUI() {
-        const dur = state.spinDuration;
-        els.spinSpeedSlider.value = dur;
-        els.speedValueLabel.textContent = `${dur.toFixed(1)}s`;
-        els.speedPresetBtns.forEach(btn => {
-          const val = Number(btn.dataset.speed);
-          btn.classList.toggle('active', Math.abs(val - dur) < 0.01);
+      function playWinChime() {
+        const ac = ensureAudio();
+        if (!ac) return;
+        [523.25, 659.25, 783.99, 1046.5].forEach((freq, i) => {
+          const osc = ac.createOscillator();
+          const gain = ac.createGain();
+          const start = ac.currentTime + i * 0.08;
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(freq, start);
+          gain.gain.setValueAtTime(0.11, start);
+          gain.gain.exponentialRampToValueAtTime(0.001, start + 0.34);
+          osc.connect(gain).connect(ac.destination);
+          osc.start(start);
+          osc.stop(start + 0.36);
         });
       }
 
-      function spinWheel() {
-        if (isSpinning) return;
-        const students = getWheelStudents();
-        if (students.length === 0) {
-          showToast('No active present students on the wheel.');
-          return;
+      function playTimeUpBeep() {
+        const ac = ensureAudio();
+        if (!ac) return;
+        [880, 880, 660].forEach((freq, i) => {
+          const osc = ac.createOscillator();
+          const gain = ac.createGain();
+          const start = ac.currentTime + i * 0.16;
+          osc.type = "square";
+          osc.frequency.setValueAtTime(freq, start);
+          gain.gain.setValueAtTime(0.07, start);
+          gain.gain.exponentialRampToValueAtTime(0.001, start + 0.12);
+          osc.connect(gain).connect(ac.destination);
+          osc.start(start);
+          osc.stop(start + 0.13);
+        });
+      }
+
+      // =======================================================================
+      // WHEEL CANVAS & SPIN PHYSICS
+      // =======================================================================
+      function resizeCanvas() {
+        const rect = el.canvas.parentElement.getBoundingClientRect();
+        const size = Math.max(240, Math.floor(rect.width));
+        const dpr = window.devicePixelRatio || 1;
+        el.canvas.width = size * dpr;
+        el.canvas.height = size * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        drawWheel();
+      }
+
+      function drawWheel() {
+        const dpr = window.devicePixelRatio || 1;
+        const size = el.canvas.width / dpr;
+        const cx = size / 2;
+        const cy = size / 2;
+        const radius = size / 2 - 18;
+        const active = getActiveStudents();
+        const styles = getComputedStyle(document.documentElement);
+
+        ctx.clearRect(0, 0, size, size);
+
+        // Outer Rim
+        ctx.beginPath();
+        ctx.arc(cx, cy, radius + 7, 0, Math.PI * 2);
+        ctx.fillStyle = styles.getPropertyValue("--wheel-rim").trim();
+        ctx.fill();
+
+        if (active.length === 0) {
+          ctx.beginPath();
+          ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+          ctx.fillStyle = styles.getPropertyValue("--bg-surface-2").trim();
+          ctx.fill();
+          ctx.fillStyle = styles.getPropertyValue("--text-muted").trim();
+          ctx.font = "700 15px Inter, sans-serif";
+          ctx.textAlign = "center";
+          ctx.textBaseline = "middle";
+          ctx.fillText("Add active students to spin", cx, cy);
+        } else {
+          const sliceAngle = (Math.PI * 2) / active.length;
+          active.forEach((student, i) => {
+            const startAngle = currentRotation + i * sliceAngle;
+            const endAngle = startAngle + sliceAngle;
+
+            ctx.beginPath();
+            ctx.moveTo(cx, cy);
+            ctx.arc(cx, cy, radius, startAngle, endAngle);
+            ctx.closePath();
+            ctx.fillStyle = SLICE_COLORS[i % SLICE_COLORS.length];
+            ctx.fill();
+            ctx.strokeStyle = "rgba(255,255,255,0.22)";
+            ctx.lineWidth = 2;
+            ctx.stroke();
+
+            ctx.save();
+            ctx.translate(cx, cy);
+            ctx.rotate(startAngle + sliceAngle / 2);
+            ctx.textAlign = "right";
+            ctx.textBaseline = "middle";
+            ctx.fillStyle = "#ffffff";
+            const fontSize = Math.max(10, Math.min(18, Math.floor(205 / Math.max(8, active.length))));
+            ctx.font = `700 ${fontSize}px Inter, sans-serif`;
+            const maxChars = 16;
+            const label = student.name.length > maxChars ? student.name.slice(0, maxChars - 1) + "…" : student.name;
+            ctx.shadowColor = "rgba(0,0,0,0.42)";
+            ctx.shadowBlur = 4;
+            ctx.fillText(label, radius - 14, 0);
+            ctx.restore();
+          });
         }
 
-        stopWinnerTimer();
-        closeModal('winnerModal');
-        ensureAudio();
+        // Top Pointer (12 o'clock)
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(cx - 14, 4);
+        ctx.lineTo(cx + 14, 4);
+        ctx.lineTo(cx, 32);
+        ctx.closePath();
+        ctx.fillStyle = styles.getPropertyValue("--pointer-color").trim();
+        ctx.fill();
+        ctx.lineWidth = 3;
+        ctx.strokeStyle = styles.getPropertyValue("--pointer-stroke").trim();
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      function getSliceIndexAtPointer(rotation, count) {
+        if (!count) return -1;
+        const sliceAngle = (Math.PI * 2) / count;
+        const pointerAngle = (3 * Math.PI) / 2;
+        const normalized = ((pointerAngle - rotation) % (Math.PI * 2) + Math.PI * 2) % (Math.PI * 2);
+        return Math.floor(normalized / sliceAngle) % count;
+      }
+
+      function spinWheel() {
+        const active = getActiveStudents();
+        if (isSpinning || active.length === 0) return;
 
         isSpinning = true;
-        updateSpinButtonStates();
+        updateControlsDisabled();
 
-        const durationSec = state.spinDuration || 5;
-        const durationMs = durationSec * 1000;
-        const baseTurns = Math.max(4, Math.round(durationSec * 1.55));
-        const extraTurns = baseTurns + Math.floor(Math.random() * 3);
-        const randomOffset = Math.random() * Math.PI * 2;
-        const totalDelta = extraTurns * Math.PI * 2 + randomOffset;
-        const easePower = 3.2 + ((durationSec - 2) / 8) * 2.0;
-
-        const startAngle = currentAngle;
+        const durationMs = state.spinDuration * 1000;
+        const startRotation = currentRotation;
+        const extraSpins = 5 + Math.floor(state.spinDuration * 0.9);
+        const targetOffset = extraSpins * Math.PI * 2 + Math.random() * Math.PI * 2;
         const startTime = performance.now();
-        let lastSliceIndex = getWinnerIndexForAngle(currentAngle, students.length);
+        let prevSlice = getSliceIndexAtPointer(currentRotation, active.length);
 
         function animate(now) {
           const elapsed = now - startTime;
-          const t = Math.min(1, elapsed / durationMs);
-          const ease = 1 - Math.pow(1 - t, easePower);
+          const progress = Math.min(elapsed / durationMs, 1);
+          const eased = 1 - Math.pow(1 - progress, 3);
+          currentRotation = startRotation + targetOffset * eased;
 
-          currentAngle = startAngle + totalDelta * ease;
-
-          const currentIndex = getWinnerIndexForAngle(currentAngle, students.length);
-          if (currentIndex !== lastSliceIndex) {
-            lastSliceIndex = currentIndex;
+          const currentSlice = getSliceIndexAtPointer(currentRotation, active.length);
+          if (currentSlice !== prevSlice) {
             playTick();
-            pointerKick = -0.34;
+            prevSlice = currentSlice;
           }
-
-          pointerKick *= 0.82;
-          if (Math.abs(pointerKick) < 0.005) pointerKick = 0;
 
           drawWheel();
 
-          if (t < 1) {
+          if (progress < 1) {
             requestAnimationFrame(animate);
           } else {
-            pointerKick = 0;
-            currentAngle = currentAngle % (Math.PI * 2);
+            currentRotation %= Math.PI * 2;
             isSpinning = false;
-            drawWheel();
-            handleSpinComplete(students[currentIndex]);
+            updateControlsDisabled();
+            const winnerIdx = getSliceIndexAtPointer(currentRotation, active.length);
+            handleWinner(active[winnerIdx]);
           }
         }
 
         requestAnimationFrame(animate);
       }
 
-      function handleSpinComplete(winner) {
-        const cls = getCurrentClass();
-        const pickNumber = cls.history.length + 1;
-        const historyId = uid('hist');
-        const autoElim = cls.autoEliminate;
+      function handleWinner(student) {
+        if (!student) return;
+        playWinChime();
+        lastWinnerId = student.id;
 
-        if (autoElim) {
-          const target = cls.students.find(s => s.id === winner.id);
-          if (target) {
-            target.status = 'eliminated';
-            cls.undoStack.push({ studentId: target.id, historyId });
-          }
-        }
+        const cls = getCurrentClass();
+        const historyId = uid();
+        const prevStatus = student.status;
 
         cls.history.unshift({
           id: historyId,
-          pickNumber,
-          studentId: winner.id,
-          name: winner.name,
-          timestamp: new Date().toISOString(),
-          eliminated: autoElim,
-          undone: false
+          name: student.name,
+          time: new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" })
         });
+        if (cls.history.length > 60) cls.history.pop();
 
-        latestWinnerContext = {
-          studentId: winner.id,
-          name: winner.name,
-          historyId,
-          pickNumber,
-          wasAutoEliminated: autoElim
-        };
+        if (state.autoEliminate) {
+          student.status = "eliminated";
+        }
 
-        markStateChanged();
+        undoStack.push({ classId: cls.id, studentId: student.id, prevStatus, historyId });
+        if (undoStack.length > 30) undoStack.shift();
+
+        markChanged();
         renderAll();
-        playWinFanfare();
-        launchConfetti();
-        openWinnerModal();
+
+        resetTimer(timerDefaultSec);
+        el.winnerNameDisplay.textContent = student.name;
+        el.winnerModal.classList.add("open");
+      }
+
+      function performUndo() {
+        if (!undoStack.length || isSpinning) return;
+        const last = undoStack.pop();
+        const cls = state.classes.find(c => c.id === last.classId);
+        if (cls) {
+          const student = cls.students.find(s => s.id === last.studentId);
+          if (student) student.status = last.prevStatus;
+          cls.history = cls.history.filter(h => h.id !== last.historyId);
+        }
+        markChanged();
+        renderAll();
       }
 
       // =======================================================================
-      // WINNER COUNTDOWN TIMER LOGIC
+      // WINNER COUNTDOWN TIMER
       // =======================================================================
-      function formatMMSS(totalSec) {
-        const s = Math.max(0, Math.ceil(totalSec));
-        const mins = Math.floor(s / 60);
-        const secs = s % 60;
-        return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+      function formatSec(sec) {
+        const m = String(Math.floor(sec / 60)).padStart(2, "0");
+        const s = String(sec % 60).padStart(2, "0");
+        return `${m}:${s}`;
       }
 
-      function stopWinnerTimer() {
-        timer.running = false;
-        if (timer.intervalId) {
-          clearInterval(timer.intervalId);
-          timer.intervalId = null;
+      function stopTimer() {
+        if (timerInterval) {
+          clearInterval(timerInterval);
+          timerInterval = null;
         }
-        renderTimerUI();
+        el.timerToggleBtn.textContent = "▶ Start";
       }
 
-      function setWinnerTimerDuration(seconds, persist = true) {
-        const valid = Math.min(600, Math.max(1, Math.round(Number(seconds) || 30)));
-        stopWinnerTimer();
-        timer.totalSeconds = valid;
-        timer.remainingMs = valid * 1000;
-        timer.lastWholeSecond = valid;
-        if (persist) {
-          state.defaultTimerSeconds = valid;
-          markStateChanged();
-        }
-        renderTimerUI();
+      function resetTimer(sec = timerDefaultSec) {
+        stopTimer();
+        timerRemaining = sec;
+        el.timerDisplay.textContent = formatSec(timerRemaining);
+        el.timerDisplay.classList.toggle("urgent", timerRemaining <= 5 && timerRemaining > 0);
       }
 
-      function toggleWinnerTimer() {
-        ensureAudio();
-        if (timer.running) {
-          stopWinnerTimer();
+      function toggleTimer() {
+        if (timerInterval) {
+          stopTimer();
           return;
         }
-        if (timer.remainingMs <= 0) {
-          timer.remainingMs = timer.totalSeconds * 1000;
-          timer.lastWholeSecond = timer.totalSeconds;
-        }
-        timer.running = true;
-        timer.lastTickTime = performance.now();
-        timer.intervalId = setInterval(tickWinnerTimer, 80);
-        renderTimerUI();
-      }
-
-      function tickWinnerTimer() {
-        const now = performance.now();
-        const delta = now - timer.lastTickTime;
-        timer.lastTickTime = now;
-        timer.remainingMs = Math.max(0, timer.remainingMs - delta);
-
-        const wholeSec = Math.ceil(timer.remainingMs / 1000);
-        if (wholeSec !== timer.lastWholeSecond) {
-          timer.lastWholeSecond = wholeSec;
-          if (wholeSec > 0 && wholeSec <= 3) {
-            playTimerSoftTick();
+        if (timerRemaining <= 0) timerRemaining = timerDefaultSec;
+        el.timerToggleBtn.textContent = "⏸ Pause";
+        timerInterval = setInterval(() => {
+          timerRemaining--;
+          el.timerDisplay.textContent = formatSec(Math.max(0, timerRemaining));
+          el.timerDisplay.classList.toggle("urgent", timerRemaining <= 5);
+          if (timerRemaining <= 0) {
+            stopTimer();
+            playTimeUpBeep();
           }
-        }
-
-        if (timer.remainingMs <= 0) {
-          stopWinnerTimer();
-          playTimerBell();
-          showToast("Time's up!");
-        } else {
-          renderTimerUI();
-        }
-      }
-
-      function renderTimerUI() {
-        const secLeft = timer.remainingMs / 1000;
-        const pct = timer.totalSeconds > 0 ? Math.max(0, Math.min(100, (secLeft / timer.totalSeconds) * 100)) : 0;
-
-        els.timerReadout.textContent = formatMMSS(secLeft);
-        els.timerProgressFill.style.width = `${pct}%`;
-
-        // Green -> Amber -> Red progression
-        const isDanger = (secLeft <= 5 || pct <= 20) && (timer.running || secLeft === 0);
-        const isWarn = !isDanger && pct <= 50 && timer.running;
-
-        els.timerReadout.classList.toggle('danger', isDanger);
-        els.timerReadout.classList.toggle('warn', isWarn);
-        els.timerProgressFill.classList.toggle('danger', isDanger);
-        els.timerProgressFill.classList.toggle('warn', isWarn);
-
-        if (timer.running) {
-          els.btnTimerStartPause.className = 'btn btn-secondary btn-sm';
-          els.btnTimerStartPause.innerHTML = `${ICONS.pause}<span>Pause</span>`;
-        } else {
-          els.btnTimerStartPause.className = 'btn btn-success btn-sm';
-          const label = timer.remainingMs < timer.totalSeconds * 1000 && timer.remainingMs > 0 ? 'Resume' : 'Start';
-          els.btnTimerStartPause.innerHTML = `${ICONS.play}<span>${label}</span>`;
-        }
-
-        els.timerPresetBtns.forEach(btn => {
-          btn.classList.toggle('active', Number(btn.dataset.seconds) === timer.totalSeconds);
-        });
+        }, 1000);
       }
 
       // =======================================================================
-      // WINNER MODAL
+      // UI RENDERING
       // =======================================================================
-      function openWinnerModal() {
-        if (!latestWinnerContext) return;
-        const { name, pickNumber, wasAutoEliminated, studentId, historyId } = latestWinnerContext;
-
-        els.winnerEyebrow.textContent = `Pick #${pickNumber} • Selected Student`;
-        els.winnerNameDisplay.textContent = name;
-        setWinnerTimerDuration(state.defaultTimerSeconds || 30, false);
-
-        if (wasAutoEliminated) {
-          els.winnerStatusPill.textContent = 'Auto-Eliminated from Wheel';
-          els.winnerStatusPill.className = 'winner-status-pill eliminated';
-          els.winnerActions.innerHTML = `
-            <button class="btn btn-secondary" id="wmKeepBtn">Keep on Wheel</button>
-            <button class="btn btn-secondary" id="wmCloseBtn">Close</button>
-            <button class="btn btn-primary" id="wmSpinAgainBtn">Spin Again</button>
-          `;
-          document.getElementById('wmKeepBtn').onclick = () => {
-            undoLastElimination();
-            closeModal('winnerModal');
-          };
-          document.getElementById('wmCloseBtn').onclick = () => closeModal('winnerModal');
-          document.getElementById('wmSpinAgainBtn').onclick = () => spinWheel();
-        } else {
-          els.winnerStatusPill.textContent = 'Kept on Wheel';
-          els.winnerStatusPill.className = 'winner-status-pill kept';
-          els.winnerActions.innerHTML = `
-            <button class="btn btn-danger-soft" id="wmElimBtn">Eliminate &amp; Close</button>
-            <button class="btn btn-secondary" id="wmKeepBtn">Keep on Wheel</button>
-            <button class="btn btn-secondary" id="wmCloseBtn">Close</button>
-          `;
-          document.getElementById('wmElimBtn').onclick = () => {
-            eliminateStudentManually(studentId, historyId);
-            closeModal('winnerModal');
-          };
-          document.getElementById('wmKeepBtn').onclick = () => closeModal('winnerModal');
-          document.getElementById('wmCloseBtn').onclick = () => closeModal('winnerModal');
-        }
-
-        openModal('winnerModal');
+      function updateControlsDisabled() {
+        const hasActive = getActiveStudents().length > 0;
+        const canUndo = undoStack.length > 0 && !isSpinning;
+        el.spinBtn.disabled = isSpinning || !hasActive;
+        el.centerSpinBtn.disabled = isSpinning || !hasActive;
+        el.presSpinBtn.disabled = isSpinning || !hasActive;
+        el.shuffleBtn.disabled = isSpinning || !hasActive;
+        el.undoBtn.disabled = !canUndo;
+        el.presUndoBtn.disabled = !canUndo;
       }
 
-      function eliminateStudentManually(studentId, historyId) {
+      function renderClassSelect() {
+        el.classSelect.innerHTML = state.classes
+          .map(c => `<option value="${c.id}" ${c.id === state.activeClassId ? "selected" : ""}>${escapeHtml(c.name)}</option>`)
+          .join("");
+        el.deleteClassBtn.disabled = state.classes.length <= 1;
+      }
+
+      function renderStats() {
         const cls = getCurrentClass();
-        const student = cls.students.find(s => s.id === studentId);
-        if (student && student.status === 'active') {
-          student.status = 'eliminated';
-          cls.undoStack.push({ studentId, historyId });
-          const hist = cls.history.find(h => h.id === historyId);
-          if (hist) hist.eliminated = true;
-          markStateChanged();
-          renderAll();
-          showToast(`Eliminated ${student.name}`);
-        }
+        const students = cls.students;
+        const active = students.filter(s => s.status === "active").length;
+        const absent = students.filter(s => s.status === "absent").length;
+        const eliminated = students.filter(s => s.status === "eliminated").length;
+
+        el.countActive.textContent = active;
+        el.countAbsent.textContent = absent;
+        el.countEliminated.textContent = eliminated;
+        el.tabStudentsBadge.textContent = students.length;
+        el.tabHistoryBadge.textContent = cls.history.length;
+        el.presClassInfo.textContent = `${cls.name} • ${active}`;
       }
 
-      // =======================================================================
-      // SMART EXCEL / GOOGLE SHEETS PASTE PARSER
-      // =======================================================================
-      function parseExcelPaste(rawText, smartCleanup) {
-        const lines = rawText.split(/\r?\n/);
-        const results = [];
-        let blankSkipped = 0;
+      function renderStudentList() {
+        const query = el.searchInput.value.trim().toLowerCase();
+        const students = getCurrentClass().students;
+        const filtered = query ? students.filter(s => s.name.toLowerCase().includes(query)) : students;
 
-        const headerWords = new Set([
-          'name', 'names', 'student', 'student name', 'students',
-          'full name', 'roll no', 's.no', 'sr no', 'sl no'
-        ]);
-
-        lines.forEach((rawLine, idx) => {
-          let line = rawLine.trim();
-          if (!line) {
-            blankSkipped++;
-            return;
-          }
-
-          if (smartCleanup) {
-            if (line.includes('\t')) {
-              const cols = line.split('\t').map(c => c.trim()).filter(Boolean);
-              let picked = '';
-              for (let c = 0; c < cols.length; c++) {
-                const col = cols[c];
-                if (/^(#|\d+[.):\-]?|sr\.?\s*no\.?|s\.?\s*no\.?|sl\.?\s*no\.?|roll\s*(no\.?|#)?)$/i.test(col)) {
-                  continue;
-                }
-                picked = col;
-                if (
-                  c + 1 < cols.length &&
-                  /^[A-Za-z\u00C0-\u024F'-]{2,}$/.test(col) &&
-                  /^[A-Za-z\u00C0-\u024F'-]{2,}$/.test(cols[c + 1])
-                ) {
-                  picked = `${col} ${cols[c + 1]}`;
-                }
-                break;
-              }
-              line = picked || cols[0] || '';
-            }
-
-            line = line.replace(/^#?\d+\s*[.):\-–—]+\s*/, '');
-            line = line.replace(/^\d+\s+(?=[A-Za-z\u00C0-\u024F])/, '');
-            line = line.replace(/\s+/g, ' ').trim();
-
-            if (!line) {
-              blankSkipped++;
-              return;
-            }
-            if (idx === 0 && headerWords.has(line.toLowerCase())) {
-              return;
-            }
-          }
-
-          if (line) results.push(line);
-        });
-
-        return { parsedNames: results, blankSkipped };
-      }
-
-      function handleConfirmPaste() {
-        const raw = els.pasteTextarea.value;
-        if (!raw.trim()) {
-          showToast('Please paste at least one name.');
+        if (!filtered.length) {
+          el.studentList.innerHTML = `<div class="empty-state">No students found. Add names or paste from Excel!</div>`;
           return;
         }
 
-        const smart = els.chkSmartCleanup.checked;
-        const mode = document.querySelector('input[name="pasteMode"]:checked').value;
-        const { parsedNames, blankSkipped } = parseExcelPaste(raw, smart);
-
-        const cls = getCurrentClass();
-        if (mode === 'replace') {
-          cls.students = [];
-          cls.undoStack = [];
-        }
-
-        const existingLower = new Set(cls.students.map(s => s.name.toLowerCase()));
-        let added = 0;
-        let duplicatesSkipped = 0;
-
-        for (const name of parsedNames) {
-          const key = name.toLowerCase();
-          if (smart && existingLower.has(key)) {
-            duplicatesSkipped++;
-            continue;
-          }
-          existingLower.add(key);
-          cls.students.push({
-            id: uid('stu'),
-            name,
-            status: 'active',
-            absent: false
-          });
-          added++;
-        }
-
-        markStateChanged();
-        renderAll();
-        closeModal('pasteModal');
-        els.pasteTextarea.value = '';
-
-        const parts = [`Added ${added} ${added === 1 ? 'name' : 'names'}`];
-        if (duplicatesSkipped > 0) parts.push(`${duplicatesSkipped} duplicate${duplicatesSkipped > 1 ? 's' : ''} skipped`);
-        if (blankSkipped > 0) parts.push(`${blankSkipped} blank ignored`);
-        showToast(parts.join(' • '));
+        el.studentList.innerHTML = filtered.map((s, idx) => `
+          <div class="student-row is-${s.status}" data-id="${s.id}">
+            <div class="student-info">
+              <span class="color-dot" style="background:${SLICE_COLORS[idx % SLICE_COLORS.length]}"></span>
+              <span class="student-name">${escapeHtml(s.name)}</span>
+              <span class="status-chip ${s.status}">${s.status}</span>
+            </div>
+            <div class="row-actions">
+              <button class="mini-btn" data-action="cycle" title="Cycle Active / Absent / Eliminated">Status</button>
+              <button class="mini-btn del" data-action="delete" title="Remove">✕</button>
+            </div>
+          </div>
+        `).join("");
       }
 
-      // =======================================================================
-      // STUDENT & CLASS ACTIONS
-      // =======================================================================
-      function addSingleStudent(name) {
-        const clean = name.replace(/\s+/g, ' ').trim();
-        if (!clean) return;
-        const cls = getCurrentClass();
-        if (cls.students.some(s => s.name.toLowerCase() === clean.toLowerCase())) {
-          showToast(`"${clean}" is already in this class.`);
+      function renderHistory() {
+        const history = getCurrentClass().history;
+        if (!history.length) {
+          el.historyList.innerHTML = `<div class="empty-state">No spins yet. Spin the wheel to track winners!</div>`;
           return;
         }
-        cls.students.push({ id: uid('stu'), name: clean, status: 'active', absent: false });
-        markStateChanged();
-        renderAll();
-        showToast(`Added ${clean}`);
+        el.historyList.innerHTML = history.map((h, i) => `
+          <div class="history-item">
+            <strong>#${history.length - i} &nbsp;${escapeHtml(h.name)}</strong>
+            <span class="history-time">${h.time}</span>
+          </div>
+        `).join("");
       }
 
-      function toggleAbsent(studentId) {
-        const cls = getCurrentClass();
-        const student = cls.students.find(s => s.id === studentId);
-        if (!student) return;
-        student.absent = !student.absent;
-        markStateChanged();
-        renderAll();
-      }
-
-      function removeStudent(studentId) {
-        const cls = getCurrentClass();
-        cls.students = cls.students.filter(s => s.id !== studentId);
-        cls.undoStack = cls.undoStack.filter(u => u.studentId !== studentId);
-        markStateChanged();
-        renderAll();
-      }
-
-      function restoreStudent(studentId) {
-        const cls = getCurrentClass();
-        const student = cls.students.find(s => s.id === studentId);
-        if (!student) return;
-        student.status = 'active';
-        cls.undoStack = cls.undoStack.filter(u => u.studentId !== studentId);
-        markStateChanged();
-        renderAll();
-        showToast(`Restored ${student.name} to the wheel`);
-      }
-
-      function undoLastElimination() {
-        const cls = getCurrentClass();
-        while (cls.undoStack.length > 0) {
-          const entry = cls.undoStack.pop();
-          const student = cls.students.find(s => s.id === entry.studentId);
-          if (student && student.status === 'eliminated') {
-            student.status = 'active';
-            const hist = cls.history.find(h => h.id === entry.historyId);
-            if (hist) hist.undone = true;
-            markStateChanged();
-            renderAll();
-            showToast(`Restored ${student.name} to the wheel`);
-            return;
-          }
-        }
-        markStateChanged();
-        renderAll();
-      }
-
-      function resetRoundConfirmed() {
-        const cls = getCurrentClass();
-        let count = 0;
-        cls.students.forEach(s => {
-          if (s.status === 'eliminated') {
-            s.status = 'active';
-            count++;
-          }
+      function syncSettingsUI() {
+        el.html.setAttribute("data-theme", state.theme);
+        el.themeToggleBtn.textContent = state.theme === "dark" ? "☀️" : "🌙";
+        el.soundToggleBtn.textContent = state.sound ? "🔊" : "🔇";
+        el.autosaveCheck.checked = state.autosave;
+        el.autoEliminateCheck.checked = state.autoEliminate;
+        el.speedSlider.value = state.spinDuration;
+        el.speedBadge.textContent = `${Number(state.spinDuration).toFixed(1)}s`;
+        el.presetPills.forEach(btn => {
+          btn.classList.toggle("active", Number(btn.dataset.speed) === Number(state.spinDuration));
         });
-        cls.undoStack = [];
-        markStateChanged();
-        renderAll();
-        showToast(count > 0 ? `Restored ${count} eliminated student${count > 1 ? 's' : ''}` : 'All students are already active');
       }
 
-      function shuffleActiveStudents() {
-        const cls = getCurrentClass();
-        for (let i = cls.students.length - 1; i > 0; i--) {
+      function renderAll() {
+        syncSettingsUI();
+        renderClassSelect();
+        renderStats();
+        renderStudentList();
+        renderHistory();
+        updateControlsDisabled();
+        drawWheel();
+      }
+
+      function escapeHtml(str) {
+        return String(str).replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+      }
+
+      // =======================================================================
+      // PRESENTATION MODE
+      // =======================================================================
+      function togglePresentationMode(forceState) {
+        const next = typeof forceState === "boolean" ? forceState : !el.body.classList.contains("presentation-mode");
+        el.body.classList.toggle("presentation-mode", next);
+        setTimeout(resizeCanvas, 50);
+      }
+
+      // =======================================================================
+      // EVENT LISTENERS
+      // =======================================================================
+      el.spinBtn.addEventListener("click", spinWheel);
+      el.centerSpinBtn.addEventListener("click", spinWheel);
+      el.presSpinBtn.addEventListener("click", spinWheel);
+      el.canvas.addEventListener("click", spinWheel);
+
+      el.undoBtn.addEventListener("click", performUndo);
+      el.presUndoBtn.addEventListener("click", performUndo);
+
+      el.presModeBtn.addEventListener("click", () => togglePresentationMode(true));
+      el.presExitBtn.addEventListener("click", () => togglePresentationMode(false));
+
+      el.shuffleBtn.addEventListener("click", () => {
+        const arr = getCurrentClass().students;
+        for (let i = arr.length - 1; i > 0; i--) {
           const j = Math.floor(Math.random() * (i + 1));
-          [cls.students[i], cls.students[j]] = [cls.students[j], cls.students[i]];
+          [arr[i], arr[j]] = [arr[j], arr[i]];
         }
-        markStateChanged();
+        markChanged();
         renderAll();
-        showToast('Shuffled wheel slice order');
+      });
+
+      el.resetRoundBtn.addEventListener("click", () => {
+        getCurrentClass().students.forEach(s => {
+          if (s.status === "eliminated") s.status = "active";
+        });
+        markChanged();
+        renderAll();
+      });
+
+      // Speed Controls (Slider + Presets + Fine-tune -/+)
+      function setSpeed(val) {
+        state.spinDuration = Math.min(10, Math.max(2, Math.round(val * 2) / 2));
+        markChanged();
+        syncSettingsUI();
       }
 
-      // =======================================================================
-      // MODALS & CUSTOM DIALOGS
-      // =======================================================================
-      function openModal(id) {
-        document.getElementById(id).classList.add('open');
+      el.speedSlider.addEventListener("input", e => setSpeed(parseFloat(e.target.value)));
+      el.speedMinusBtn.addEventListener("click", () => setSpeed(state.spinDuration - 0.5));
+      el.speedPlusBtn.addEventListener("click", () => setSpeed(state.spinDuration + 0.5));
+      el.presetPills.forEach(btn => btn.addEventListener("click", () => setSpeed(parseFloat(btn.dataset.speed))));
+
+      // Header Controls
+      el.themeToggleBtn.addEventListener("click", () => {
+        state.theme = state.theme === "dark" ? "light" : "dark";
+        markChanged();
+        renderAll();
+      });
+
+      el.soundToggleBtn.addEventListener("click", () => {
+        state.sound = !state.sound;
+        markChanged();
+        syncSettingsUI();
+      });
+
+      el.autosaveCheck.addEventListener("change", e => {
+        state.autosave = e.target.checked;
+        persistState(false);
+      });
+
+      el.saveBtn.addEventListener("click", () => persistState(true));
+
+      el.autoEliminateCheck.addEventListener("change", e => {
+        state.autoEliminate = e.target.checked;
+        markChanged();
+      });
+
+      // Multi-Class
+      el.classSelect.addEventListener("change", e => {
+        state.activeClassId = e.target.value;
+        markChanged();
+        renderAll();
+      });
+
+      el.addClassBtn.addEventListener("click", () => {
+        const name = prompt("Enter new class name:", `Class ${state.classes.length + 1}`);
+        if (!name || !name.trim()) return;
+        const newClass = { id: "cls-" + uid(), name: name.trim(), students: [], history: [] };
+        state.classes.push(newClass);
+        state.activeClassId = newClass.id;
+        markChanged();
+        renderAll();
+      });
+
+      el.renameClassBtn.addEventListener("click", () => {
+        const cls = getCurrentClass();
+        const name = prompt("Rename class:", cls.name);
+        if (!name || !name.trim()) return;
+        cls.name = name.trim();
+        markChanged();
+        renderAll();
+      });
+
+      el.deleteClassBtn.addEventListener("click", () => {
+        if (state.classes.length <= 1) return;
+        const cls = getCurrentClass();
+        if (!confirm(`Delete "${cls.name}"?`)) return;
+        state.classes = state.classes.filter(c => c.id !== cls.id);
+        state.activeClassId = state.classes[0].id;
+        markChanged();
+        renderAll();
+      });
+
+      // Tabs
+      el.tabBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+          const target = btn.dataset.tab;
+          el.tabBtns.forEach(b => b.classList.toggle("active", b === btn));
+          el.tabContents.forEach(c => c.classList.toggle("active", c.id === `tab-${target}`));
+        });
+      });
+
+      // Students CRUD
+      el.addStudentForm.addEventListener("submit", e => {
+        e.preventDefault();
+        const name = el.newStudentInput.value.trim();
+        if (!name) return;
+        getCurrentClass().students.push({ id: uid(), name, status: "active" });
+        el.newStudentInput.value = "";
+        markChanged();
+        renderAll();
+      });
+
+      el.searchInput.addEventListener("input", renderStudentList);
+
+      el.studentList.addEventListener("click", e => {
+        const btn = e.target.closest("button");
+        if (!btn) return;
+        const id = btn.closest(".student-row").dataset.id;
+        const cls = getCurrentClass();
+        const student = cls.students.find(s => s.id === id);
+        if (!student) return;
+
+        if (btn.dataset.action === "delete") {
+          cls.students = cls.students.filter(s => s.id !== id);
+        } else if (btn.dataset.action === "cycle") {
+          const order = ["active", "absent", "eliminated"];
+          student.status = order[(order.indexOf(student.status) + 1) % order.length];
+        }
+        markChanged();
+        renderAll();
+      });
+
+      // History & Backup
+      el.clearHistoryBtn.addEventListener("click", () => {
+        getCurrentClass().history = [];
+        markChanged();
+        renderAll();
+      });
+
+      el.markAllActiveBtn.addEventListener("click", () => {
+        getCurrentClass().students.forEach(s => (s.status = "active"));
+        markChanged();
+        renderAll();
+      });
+
+      el.clearStudentsBtn.addEventListener("click", () => {
+        if (!confirm("Remove all students from this class?")) return;
+        getCurrentClass().students = [];
+        markChanged();
+        renderAll();
+      });
+
+      el.exportJsonBtn.addEventListener("click", () => {
+        const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = `classroom-spin-wheel-backup-${new Date().toISOString().slice(0, 10)}.json`;
+        a.click();
+        URL.revokeObjectURL(url);
+      });
+
+      el.importJsonBtn.addEventListener("click", () => el.importFileInput.click());
+      el.importFileInput.addEventListener("change", e => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            const imported = JSON.parse(reader.result);
+            if (!imported.classes || !Array.isArray(imported.classes) || !imported.classes.length) {
+              alert("Invalid backup file.");
+              return;
+            }
+            state = { ...defaultState(), ...imported };
+            persistState(true);
+            renderAll();
+          } catch {
+            alert("Could not read JSON file.");
+          }
+        };
+        reader.readAsText(file);
+        e.target.value = "";
+      });
+
+      // Bulk Excel Modal
+      function openBulkModal() {
+        el.bulkModal.classList.add("open");
+        el.bulkInput.focus();
+      }
+      function closeBulkModal() {
+        el.bulkModal.classList.remove("open");
       }
 
-      function closeModal(
+      el.openBulkModalBtn.addEventListener("click", openBulkModal);
+      el.openBulkInlineBtn.addEventListener("click", openBulkModal);
+      el.closeBulkModalBtn.addEventListener("click", closeBulkModal);
+      el.cancelBulkBtn.addEventListener("click", closeBulkModal);
+      el.bulkModal.addEventListener("click", e => {
+        if (e.target === el.bulkModal) closeBulkModal();
+      });
+
+      el.applyBulkBtn.addEventListener("click", () => {
+        const names = parseBulkNames(el.bulkInput.value, el.smartCleanupCheck.checked);
+        if (!names.length) {
+          closeBulkModal();
+          return;
+        }
+        const mode = document.querySelector('input[name="bulkMode"]:checked').value;
+        const cls = getCurrentClass();
+
+        if (mode === "replace") {
+          cls.students = names.map(name => ({ id: uid(), name, status: "active" }));
+        } else {
+          const existing = new Set(cls.students.map(s => s.name.toLowerCase()));
+          names.forEach(name => {
+            if (!el.smartCleanupCheck.checked || !existing.has(name.toLowerCase())) {
+              cls.students.push({ id: uid(), name, status: "active" });
+              existing.add(name.toLowerCase());
+            }
+          });
+        }
+
+        el.bulkInput.value = "";
+        markChanged();
+        renderAll();
+        closeBulkModal();
+      });
+
+      // Winner Modal & Timer
+      function closeWinnerModal(newStatus) {
+        stopTimer();
+        if (newStatus && lastWinnerId) {
+          const student = getCurrentClass().students.find(s => s.id === lastWinnerId);
+          if (student) {
+            student.status = newStatus;
+            markChanged();
+            renderAll();
+          }
+        }
+        el.winnerModal.classList.remove("open");
+      }
+
+      el.modalKeepBtn.addEventListener("click", () => closeWinnerModal("active"));
+      el.modalEliminateBtn.addEventListener("click", () => closeWinnerModal("eliminated"));
+      el.modalAbsentBtn.addEventListener("click", () => closeWinnerModal("absent"));
+      el.winnerModal.addEventListener("click", e => {
+        if (e.target === el.winnerModal) closeWinnerModal(null);
+      });
+
+      el.timerToggleBtn.addEventListener("click", toggleTimer);
+      el.timerResetBtn.addEventListener("click", () => resetTimer(timerDefaultSec));
+      el.timerPresets.forEach(btn => {
+        btn.addEventListener("click", () => {
+          timerDefaultSec = parseInt(btn.dataset.sec, 10);
+          el.timerPresets.forEach(b => b.classList.toggle("active", b === btn));
+          resetTimer(timerDefaultSec);
+        });
+      });
+
+      // Keyboard Shortcuts (Space = Spin, F = Presentation Mode, Esc = Exit/Close, Ctrl+S = Save)
+      window.addEventListener("keydown", e => {
+        const tag = document.activeElement.tagName;
+        const isTyping = ["INPUT", "TEXTAREA", "SELECT"].includes(tag);
+
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") {
+          e.preventDefault();
+          persistState(true);
+          return;
+        }
+
+        if (e.key === "Escape") {
+          if (el.bulkModal.classList.contains("open")) closeBulkModal();
+          else if (el.winnerModal.classList.contains("open")) closeWinnerModal(null);
+          else if (el.body.classList.contains("presentation-mode")) togglePresentationMode(false);
+          return;
+        }
+
+        if (isTyping) return;
+
+        if (e.code === "Space") {
+          e.preventDefault();
+          if (el.winnerModal.classList.contains("open")) closeWinnerModal(null);
+          else if (!el.bulkModal.classList.contains("open")) spinWheel();
+        } else if (e.key.toLowerCase() === "f") {
+          e.preventDefault();
+          togglePresentationMode();
+        }
+      });
+
+      window.addEventListener("resize", resizeCanvas);
+
+      // Init
+      renderAll();
+      resizeCanvas();
+    })();
+  </script>
+</body>
+</html>
