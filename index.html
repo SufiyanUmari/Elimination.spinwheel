@@ -1579,7 +1579,7 @@
               line = textCell;
             }
             // Strip leading roll numbers like "1. Ali", "02 - Sara", "3 → Zaid", "4) Hamza"
-            line = line.replace(/^\s*\d+\s*[\.\-\)\]\:\→\-\–\—\|]+\s*/u, "").trim();
+            line = line.replace(/^\s*\d+\s*[.):→–—|\-\]]+\s*/, "").trim();
             // Strip surrounding quotes
             line = line.replace(/^["']+|["']+$/g, "").trim();
             if (!line) continue;
